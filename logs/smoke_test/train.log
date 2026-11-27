@@ -1,0 +1,14 @@
+2026-11-26 15:28:15 | INFO | train | datasets=['marmousi2'] train patches={'marmousi2': 512} val patches={'marmousi2': 128}
+2026-11-26 15:28:17 | INFO | train | Starting fresh training run
+2026-11-26 15:28:17 | INFO | train | model params: 1.32 M | device cuda | amp None
+2026-11-26 15:28:18 | INFO | train | step      10 | loss 0.98773 | lr 1.00e-04 | 69 samples/s | gpu 0.4 GB
+2026-11-26 15:28:19 | INFO | train | step      20 | loss 0.91272 | lr 1.00e-04 | 196 samples/s | gpu 0.4 GB
+2026-11-26 15:28:19 | INFO | train | step      30 | loss 0.82475 | lr 1.00e-04 | 190 samples/s | gpu 0.4 GB
+2026-11-26 15:28:19 | INFO | train | VALIDATION step 30: {'val_loss': 0.8096055686473846, 'val_x0_psnr_t100_400': 10.529878100745375}
+2026-11-26 15:28:19 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/smoke_test/ema_best.pt
+2026-11-26 15:28:20 | INFO | train | step      40 | loss 0.72788 | lr 1.00e-04 | 98 samples/s | gpu 0.4 GB
+2026-11-26 15:28:20 | INFO | train | step      50 | loss 0.63376 | lr 1.00e-04 | 200 samples/s | gpu 0.4 GB
+2026-11-26 15:28:21 | INFO | train | step      60 | loss 0.54987 | lr 1.00e-04 | 200 samples/s | gpu 0.4 GB
+2026-11-26 15:28:21 | INFO | train | VALIDATION step 60: {'val_loss': 0.5636755526065826, 'val_x0_psnr_t100_400': 11.38907954006929}
+2026-11-26 15:28:21 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/smoke_test/ema_best.pt
+2026-11-26 15:28:21 | INFO | train | Training finished at step 60. Best val loss 0.56368

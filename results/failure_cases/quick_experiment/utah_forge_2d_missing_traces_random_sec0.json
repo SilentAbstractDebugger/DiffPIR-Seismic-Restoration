@@ -1,0 +1,6 @@
+{
+  "reason": "DiffPIR (seismic prior) SNR below best conventional baseline",
+  "diffpir_snr": 4.866274602631404,
+  "best_baseline_snr": 5.317224271736567,
+  "run": "results/real_2d_land/quick_experiment/utah_forge_2d/missing_traces_random/sec0"
+}

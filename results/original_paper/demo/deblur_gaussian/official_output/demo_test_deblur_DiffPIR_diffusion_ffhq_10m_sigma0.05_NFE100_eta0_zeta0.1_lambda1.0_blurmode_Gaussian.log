@@ -1,0 +1,8 @@
+26-11-26 15:29:55.110 : eta:0, zeta:0.30000000000000004, lambda:7.0, guidance_scale:1.0
+26-11-26 15:30:59.739 : batch---1--> PSNR: 23.4033dB; LPIPS: 0.3125; ave LPIPS: 0.3125
+26-11-26 15:30:59.786 : -----------> Average PSNR(RGB) of (demo_test) scale factor: (1), sigma: (0.050): 23.4033 dB
+26-11-26 15:30:59.786 : -----------> Average PSNR(Y) of (demo_test) scale factor: (1), sigma: (0.050): 28.5208 dB
+26-11-26 15:30:59.786 : -----------> Average LPIPS of (demo_test) scale factor: (1), sigma: (0.050): 0.3125
+26-11-26 15:30:59.786 : -----------> Average PSNR of (demo_test) 23.4033 dB
+26-11-26 15:30:59.786 : -----------> Average PSNR-Y of (demo_test) 28.5208 dB
+26-11-26 15:30:59.786 : -----------> Average LPIPS of (demo_test) 0.3125

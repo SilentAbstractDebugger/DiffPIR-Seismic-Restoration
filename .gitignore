@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model checkpoints
+checkpoints/
+model_zoo/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Large datasets
+datasets/processed/
+datasets/original_paper/
+datasets/real_2d_land/
+datasets/real_2d_marine/
+datasets/real_3d_land/
+datasets/real_3d_marine/
+datasets/synthetic/
+datasets/utah_forge/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Virtual environments
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db

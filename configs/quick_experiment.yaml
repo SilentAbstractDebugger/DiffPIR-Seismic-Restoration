@@ -1,0 +1,15 @@
+# QUICK EXPERIMENT profile - small but legitimate experiment on all six datasets.
+# Documented subsets, a reduced model and training budget. Results are PRELIMINARY.
+profile: quick_experiment
+model: {num_channels: 64, num_res_blocks: 2, attention_resolutions: "16", channel_mult: "1,2,2,4", num_head_channels: 32}
+data:
+  max_patches_per_split: 20000
+training: {batch_size: 32, max_steps: 30000, warmup_steps: 500, val_every: 2000, ckpt_every: 2000, time_budget_hours: 22.5}
+restoration: {iter_num: 100}
+experiments:
+  test_sections_per_dataset: 1
+  max_section_width: 256
+  max_section_samples: 256
+  methods: [degraded, baseline, diffpir_seismic, diffpir_zeroshot]
+  task_list: [denoise_gaussian, missing_traces_random]
+  run_field_denoise: true

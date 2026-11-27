@@ -1,0 +1,362 @@
+project:
+  name: DiffPIR_Seismic_Project
+  seed: 42
+  paths:
+    datasets: datasets
+    processed: datasets/processed
+    splits: datasets/splits
+    checkpoints: checkpoints
+    results: results
+    logs: logs
+    original: original_diffpir
+    progress_manifest: logs/progress_manifest.json
+storage:
+  quota_gb: 220
+  safety_margin_gb: 20
+  keep_last_checkpoints: 3
+server:
+  host: 10.13.1.162
+  user: ankur_d
+  remote_dir: DiffPIR_Seismic_Project
+slurm:
+  partition: ''
+  max_cpus: 40
+  max_mem_per_cpu_gb: 4
+  max_hours: 24
+  gpu_job:
+    cpus: 8
+    mem_gb: 32
+    hours: 23
+  cpu_job:
+    cpus: 8
+    mem_gb: 32
+    hours: 6
+  light_job:
+    cpus: 2
+    mem_gb: 8
+    hours: 1
+checkpoints:
+  pretrained:
+    diffusion_ffhq_10m:
+      file: diffusion_ffhq_10m.pt
+      source: Google Drive (DPS authors), file id 1BGwhRWUoguF-D8wlZ65tf227gp3cDUDh
+        - from official DiffPIR download.sh
+      gdrive_id: 1BGwhRWUoguF-D8wlZ65tf227gp3cDUDh
+      folder_url: https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh
+      architecture:
+        num_channels: 128
+        num_res_blocks: 1
+        attention_resolutions: '16'
+        image_size: 256
+        in_channels: 3
+        learn_sigma: true
+      training_data: FFHQ 256x256 faces
+      license: Released by the DPS authors (Chung et al. 2023) for research; no explicit
+        licence file - not redistributed
+    256x256_diffusion_uncond:
+      file: 256x256_diffusion_uncond.pt
+      url: https://openaipublic.blob.core.windows.net/diffusion/jul-2021/256x256_diffusion_uncond.pt
+      architecture:
+        num_channels: 256
+        num_res_blocks: 2
+        attention_resolutions: 8,16,32
+        image_size: 256
+        in_channels: 3
+        learn_sigma: true
+      training_data: ImageNet (ILSVRC2012) 256x256, unconditional
+      license: OpenAI guided-diffusion (MIT code licence); weights publicly hosted
+        by OpenAI - not redistributed in the ZIP
+model:
+  image_size: 64
+  in_channels: 1
+  num_channels: 32
+  num_res_blocks: 1
+  attention_resolutions: '8'
+  channel_mult: 1,2,2
+  num_heads: 4
+  num_head_channels: 32
+  dropout: 0.1
+  learn_sigma: false
+  use_scale_shift_norm: true
+  resblock_updown: true
+  use_fp16: false
+diffusion:
+  num_train_timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+data:
+  patch_size: 64
+  patch_stride: 64
+  normalization: robust_percentile
+  norm_percentile: 99.5
+  split_fractions:
+    train: 0.7
+    val: 0.15
+    test: 0.15
+  guard_band_traces: 64
+  augment_flip_lateral: true
+  datasets:
+  - marmousi2
+  allow_fixture: true
+  max_patches_per_split: 512
+training:
+  batch_size: 8
+  grad_accum: 1
+  lr: 0.0001
+  weight_decay: 0.0
+  warmup_steps: 10
+  max_steps: 60
+  ema_decay: 0.9999
+  amp: none
+  grad_clip: 1.0
+  num_workers: 2
+  log_every: 10
+  val_every: 30
+  ckpt_every: 30
+  time_budget_hours: 0.5
+  val_batches: 2
+restoration:
+  iter_num: 10
+  skip_type: quad
+  lambda_: 1.0
+  zeta: 0.3
+  eta: 0.0
+  guidance_scale: 1.0
+  tile_size: 64
+  tile_overlap: 16
+  tile_batch: 16
+  final_output: x0
+experiments:
+  test_sections_per_dataset: 1
+  max_section_width: 128
+  methods:
+  - degraded
+  - baseline
+  - diffpir_seismic
+  zeroshot_model: diffusion_ffhq_10m
+  tasks:
+    denoise_gaussian:
+      type: denoise
+      noise: gaussian
+      sigma: 0.1
+    denoise_bandlimited:
+      type: denoise
+      noise: bandlimited
+      sigma: 0.1
+      band_hz:
+      - 5
+      - 60
+    missing_traces_random:
+      type: missing_traces
+      mode: random
+      ratio: 0.5
+      sigma: 0.0
+    missing_traces_gap:
+      type: missing_traces
+      mode: gap
+      ratio: 0.15
+      sigma: 0.0
+  task_list:
+  - denoise_gaussian
+  - missing_traces_random
+  field_denoise_sigma: 0.05
+  max_section_samples: 128
+  run_field_denoise: false
+datasets:
+  marmousi2:
+    category: synthetic
+    folder: synthetic/marmousi2
+    display_name: Marmousi2 (AGL Elastic Marmousi)
+    provider: Allied Geophysical Laboratories, University of Houston
+    official_page: https://wiki.seg.org/wiki/AGL_Elastic_Marmousi
+    data_type: elastic earth MODEL in depth (Vp, Vs, density) - NOT recorded seismic
+      data
+    license: CC BY 4.0 (stated on the SEG Wiki page); copyright 2004 AGL, University
+      of Houston
+    redistribution: Allowed under CC BY 4.0 with attribution and the licence text
+      kept with the data
+    citation_key: martin2006marmousi2
+    citation: 'Martin, G. S., Wiley, R., and Marfurt, K. J. (2006). Marmousi2: An
+      elastic upgrade for Marmousi. The Leading Edge, 25(2), 156-166. doi:10.1190/1.2172306'
+    known_geometry: 13601 x 2801 grid, 1.25 m spacing, 17 km x 3.5 km (Madagascar
+      Marmousi2 docs)
+    files:
+    - name: vp_marmousi-ii.segy
+      url: https://ahay.org/data/marm2/vp_marmousi-ii.segy
+      expected_bytes: 155653444
+      role: vp
+    - name: density_marmousi-ii.segy
+      url: https://ahay.org/data/marm2/density_marmousi-ii.segy
+      expected_bytes: 155653444
+      role: density
+    fallback_files:
+    - name: elastic-marmousi-model.tar.gz
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/elastic-marmousi/elastic-marmousi-model.tar.gz
+      role: archive
+    preprocessing:
+      kind: convolutional_synthetic
+      model_spacing_m: 1.25
+      lateral_decimation: 4
+      dt_s: 0.002
+      n_time_samples: 1024
+      ricker_peak_hz: 25.0
+      clean_reference: true
+  bp2004:
+    category: synthetic
+    folder: synthetic/bp2004
+    display_name: 2004 BP Velocity Estimation Benchmark Model
+    provider: BP (Billette & Brandsberg-Dahl), distributed via SEG Open Data
+    official_page: https://wiki.seg.org/wiki/2004_BP_velocity_estimation_benchmark_model
+    data_type: acoustic earth MODEL in depth (velocity + density) - NOT recorded seismic
+      data
+    license: 'BP disclaimer: provided AS IS; redistribution must include original
+      documentation/notice; modifications must be documented'
+    redistribution: Allowed only with BP's original notice and documentation of modifications
+      (see LICENSES.md)
+    citation_key: billette2005bp
+    citation: Billette, F. J., and Brandsberg-Dahl, S. (2005). The 2004 BP velocity
+      benchmark. 67th EAGE Conference & Exhibition, B035.
+    known_geometry: 6.25 m vertical x 12.5 m horizontal (from file names); grid size
+      measured at runtime
+    files:
+    - name: vel_z6.25m_x12.5m_exact.segy.gz
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/vel_z6.25m_x12.5m_exact.segy.gz
+      role: vp
+      gunzip: true
+    - name: density_z6.25m_x12.5m.segy.gz
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/density_z6.25m_x12.5m.segy.gz
+      role: density
+      gunzip: true
+    - name: 2004_Benchmark_READMES.pdf
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/2004_Benchmark_READMES.pdf
+      role: documentation
+      optional: true
+    preprocessing:
+      kind: convolutional_synthetic
+      model_spacing_m: 6.25
+      lateral_decimation: 1
+      dt_s: 0.004
+      n_time_samples: 1024
+      ricker_peak_hz: 15.0
+      clean_reference: true
+  alaska_31_81:
+    category: real_2d_land
+    folder: real_2d_land
+    display_name: USGS NPRA Alaska 2D land line 31-81 (1981)
+    provider: U.S. Geological Survey (National Petroleum Reserve-Alaska legacy archive)
+    official_page: https://wiki.seg.org/wiki/Alaska_2D_land_line_31-81
+    data_type: recorded 2D LAND prestack shot gathers (field data)
+    license: U.S. public domain (USGS NPRA Legacy Data Archive, doi:10.5066/P13KJR2T)
+    redistribution: Allowed (public domain); cite USGS
+    citation_key: usgs2023npra
+    citation: 'U.S. Geological Survey (2023). National Petroleum Reserve-Alaska (NPRA)
+      Legacy Data Archive: 1944-1982 Exploration and Seismic Data. doi:10.5066/P13KJR2T'
+    known_geometry: runtime (channels per shot, samples, dt measured from SEG-Y headers)
+    files:
+    - name: L23535.SGY
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/alaska/line31-81/L23535.SGY
+      role: shots
+    - name: L23536.SGY
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/alaska/line31-81/L23536.SGY
+      role: shots
+    - name: L23537.SGY
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/alaska/line31-81/L23537.SGY
+      role: shots
+    - name: 31_81_S.PDF
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/alaska/line31-81/31_81_S.PDF
+      role: documentation
+      optional: true
+    preprocessing:
+      kind: prestack_2d
+      section_type: common_offset
+      max_time_samples: 1024
+      n_offset_sections: 24
+      clean_reference: false
+  viking_graben:
+    category: real_2d_marine
+    folder: real_2d_marine
+    display_name: Mobil AVO Viking Graben Line 12 (North Sea)
+    provider: Mobil (released for public research), distributed via SEG Open Data
+    official_page: https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12
+    data_type: recorded 2D MARINE prestack shot gathers (field data)
+    license: Public research release via SEG Open Data; no formal licence text found
+      - do not redistribute without checking
+    redistribution: NOT confirmed - final ZIP stores only provenance + processed test
+      sections if your supervisor approves
+    citation_key: keys1998mobil
+    citation: Keys, R. G., and Foster, D. J. (Eds.) (1998). Comparison of Seismic
+      Inversion Methods on a Single Real Data Set. SEG Open File Publication No. 4.
+    known_geometry: 1001 shots x 120 channels, 1500 samples, dt = 4 ms, 25 m shot/receiver
+      spacing (SEP DATALIB report; Madagascar viking recipe)
+    files:
+    - name: seismic.segy
+      url: https://s3.amazonaws.com/open.source.geoscience/open_data/Mobil_Avo_Viking_Graben_Line_12/seismic.segy
+      role: shots
+    preprocessing:
+      kind: prestack_2d
+      section_type: common_offset
+      max_time_samples: 1024
+      n_offset_sections: 24
+      channels_per_shot: 120
+      clean_reference: false
+  teapot_dome:
+    category: real_3d_land
+    folder: real_3d_land
+    display_name: Teapot Dome 3D (NPR-3, Wyoming) - filtered migrated volume
+    provider: U.S. Department of Energy / Rocky Mountain Oilfield Testing Center (RMOTC)
+    official_page: https://wiki.seg.org/wiki/Teapot_dome_3D_survey
+    data_type: recorded 3D LAND post-stack migrated volume (field data)
+    license: 'RMOTC: non-proprietary; intended for research/testing/training; acknowledge
+      RMOTC and U.S. DOE'
+    redistribution: Non-proprietary; acknowledge RMOTC and U.S. DOE
+    citation_key: rmotc_teapot
+    citation: Rocky Mountain Oilfield Testing Center and U.S. Department of Energy.
+      Teapot Dome (NPR-3) 3D seismic survey, Natrona County, Wyoming.
+    known_geometry: 345 inlines x 188 crosslines, dt = 2 ms (Madagascar well-log paper);
+      exact sample count measured at runtime
+    files:
+    - name: filt_mig.sgy
+      url: http://s3.amazonaws.com/teapot/filt_mig.sgy
+      role: volume
+    preprocessing:
+      kind: poststack_3d
+      slice_axis: inline
+      max_time_samples: 1024
+      clean_reference: false
+      segy_inline_byte: 189
+      segy_crossline_byte: 193
+  f3_netherlands:
+    category: real_3d_marine
+    folder: real_3d_marine
+    display_name: Netherlands F3 Block 3D (North Sea) - Alaudah et al. benchmark volumes
+    provider: dGB Earth Sciences / TNO (survey); Alaudah et al., Georgia Tech (benchmark
+      packaging)
+    official_page: https://zenodo.org/records/3755060
+    data_type: recorded 3D MARINE post-stack seismic volume (field data)
+    license: 'Zenodo record: MIT; underlying F3 survey: CC BY-SA 3.0 (dGB Open Seismic
+      Repository)'
+    redistribution: Allowed with attribution (share-alike for derived data)
+    citation_key: alaudah2019facies
+    citation: Alaudah, Y., Michalowicz, P., Alfarraj, M., and AlRegib, G. (2019).
+      A machine-learning benchmark for facies classification. Interpretation, 7(3),
+      SE175-SE187. doi:10.1190/INT-2018-0249.1
+    known_geometry: runtime (volume shapes read from the .npy files)
+    files:
+    - name: data.zip
+      url: https://zenodo.org/records/3755060/files/data.zip?download=1
+      md5: bc5932279831a95c0b244fd765376d85
+      role: archive
+      extract: true
+    preprocessing:
+      kind: poststack_3d_npy
+      volume_glob: '**/train/train_seismic.npy'
+      slice_axis: inline
+      max_time_samples: 1024
+      clean_reference: false
+stage: seismic_inference
+inference:
+  checkpoint: checkpoints/seismic/ema_best.pt
+  use_ema: true
+  save_arrays: true
+profile: smoke_test
+_root: /content/DiffPIR_Seismic_Project

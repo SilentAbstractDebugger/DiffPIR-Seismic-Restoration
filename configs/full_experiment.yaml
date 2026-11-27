@@ -1,0 +1,16 @@
+# FULL EXPERIMENT profile - the complete study (multi-job training with resumption).
+profile: full_experiment
+data:
+  max_patches_per_split: 0        # 0 = no cap
+training: {batch_size: 32, max_steps: 200000, time_budget_hours: 22.5}
+restoration: {iter_num: 100}
+experiments:
+  test_sections_per_dataset: 2
+  max_section_width: 512
+  max_section_samples: 512
+  methods: [degraded, baseline, diffpir_seismic, diffpir_zeroshot]
+  task_list: [denoise_gaussian, denoise_bandlimited, missing_traces_random, missing_traces_gap]
+  run_field_denoise: true
+  ablation_nfe: [20, 50, 100]
+  ablation_lambda: [0.5, 1.0, 4.0]
+  ablation_final_output: true     # also run the official final-output convention (x_t at t=1)

@@ -1,0 +1,27 @@
+26-11-27 08:14:15.127 : eta:0, zeta:0.30000000000000004, lambda:7.0, guidance_scale:1.0
+26-11-27 08:15:37.246 : batch---1--> PSNR: 23.8924dB; LPIPS: 0.2282; ave LPIPS: 0.2282
+26-11-27 08:17:00.163 : batch---2--> PSNR: 23.6629dB; LPIPS: 0.3335; ave LPIPS: 0.2809
+26-11-27 08:18:17.153 : batch---3--> PSNR: 23.8149dB; LPIPS: 0.2782; ave LPIPS: 0.2800
+26-11-27 08:19:39.524 : batch---4--> PSNR: 24.0824dB; LPIPS: 0.3160; ave LPIPS: 0.2890
+26-11-27 08:20:58.339 : batch---5--> PSNR: 23.9773dB; LPIPS: 0.2637; ave LPIPS: 0.2839
+26-11-27 08:22:21.814 : batch---6--> PSNR: 24.9969dB; LPIPS: 0.2997; ave LPIPS: 0.2866
+26-11-27 08:23:42.943 : batch---7--> PSNR: 23.7963dB; LPIPS: 0.3049; ave LPIPS: 0.2892
+26-11-27 08:25:03.783 : batch---8--> PSNR: 24.4332dB; LPIPS: 0.3059; ave LPIPS: 0.2913
+26-11-27 08:26:21.406 : batch---9--> PSNR: 25.6300dB; LPIPS: 0.3398; ave LPIPS: 0.2967
+26-11-27 08:27:39.390 : batch--10--> PSNR: 24.2207dB; LPIPS: 0.3147; ave LPIPS: 0.2985
+26-11-27 08:29:04.404 : batch--11--> PSNR: 23.4106dB; LPIPS: 0.3648; ave LPIPS: 0.3045
+26-11-27 08:30:29.477 : batch--12--> PSNR: 24.4717dB; LPIPS: 0.2936; ave LPIPS: 0.3036
+26-11-27 08:31:50.204 : batch--13--> PSNR: 24.9501dB; LPIPS: 0.2063; ave LPIPS: 0.2961
+26-11-27 08:33:09.312 : batch--14--> PSNR: 24.0023dB; LPIPS: 0.3539; ave LPIPS: 0.3002
+26-11-27 08:34:30.530 : batch--15--> PSNR: 25.4897dB; LPIPS: 0.2835; ave LPIPS: 0.2991
+26-11-27 08:35:53.621 : batch--16--> PSNR: 24.7979dB; LPIPS: 0.4011; ave LPIPS: 0.3055
+26-11-27 08:37:05.393 : batch--17--> PSNR: 26.0983dB; LPIPS: 0.2662; ave LPIPS: 0.3032
+26-11-27 08:38:28.004 : batch--18--> PSNR: 25.7098dB; LPIPS: 0.3066; ave LPIPS: 0.3034
+26-11-27 08:39:55.591 : batch--19--> PSNR: 24.0680dB; LPIPS: 0.2920; ave LPIPS: 0.3028
+26-11-27 08:41:34.424 : batch--20--> PSNR: 23.1646dB; LPIPS: 0.3054; ave LPIPS: 0.3029
+26-11-27 08:41:34.503 : -----------> Average PSNR(RGB) of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 24.4335 dB
+26-11-27 08:41:34.504 : -----------> Average PSNR(Y) of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 29.5350 dB
+26-11-27 08:41:34.504 : -----------> Average LPIPS of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 0.3029
+26-11-27 08:41:34.504 : -----------> Average PSNR of (ffhq_val_100_images) 24.4335 dB
+26-11-27 08:41:34.505 : -----------> Average PSNR-Y of (ffhq_val_100_images) 29.5350 dB
+26-11-27 08:41:34.505 : -----------> Average LPIPS of (ffhq_val_100_images) 0.3029

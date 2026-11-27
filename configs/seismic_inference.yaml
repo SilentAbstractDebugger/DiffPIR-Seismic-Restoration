@@ -1,0 +1,6 @@
+# Stage overlay for scripts/run_inference.py and scripts/run_baselines.py.
+stage: seismic_inference
+inference:
+  checkpoint: checkpoints/seismic/ema_best.pt   # falls back to ema_last.pt, then latest training state
+  use_ema: true
+  save_arrays: true          # .npy outputs needed for evaluation and figure regeneration

@@ -1,0 +1,37 @@
+LogHandlers setup!
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/vgg.pth
+
+--- stderr ---
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+26-11-27 08:46:09.164 : eta:0, zeta:0.3999999999, lambda:7.0, guidance_scale:1.0
+[ WARN:0@36.177] global loadsave.cpp:1089 imwrite_ Unsupported depth image for selected encoder is fallbacked to CV_8U.
+26-11-27 08:47:16.341 : batch---1--> PSNR: 26.4860dB; LPIPS: 0.2171; ave LPIPS: 0.2171
+26-11-27 08:48:24.341 : batch---2--> PSNR: 25.0307dB; LPIPS: 0.2740; ave LPIPS: 0.2456
+26-11-27 08:49:32.097 : batch---3--> PSNR: 26.3654dB; LPIPS: 0.2129; ave LPIPS: 0.2347
+26-11-27 08:50:39.856 : batch---4--> PSNR: 26.9470dB; LPIPS: 0.2715; ave LPIPS: 0.2439
+26-11-27 08:51:47.747 : batch---5--> PSNR: 26.2563dB; LPIPS: 0.2330; ave LPIPS: 0.2417
+26-11-27 08:52:57.307 : batch---6--> PSNR: 25.1560dB; LPIPS: 0.3137; ave LPIPS: 0.2537
+26-11-27 08:54:05.021 : batch---7--> PSNR: 25.3970dB; LPIPS: 0.2954; ave LPIPS: 0.2597
+26-11-27 08:55:12.881 : batch---8--> PSNR: 26.0497dB; LPIPS: 0.2805; ave LPIPS: 0.2623
+26-11-27 08:56:21.372 : batch---9--> PSNR: 27.9700dB; LPIPS: 0.2763; ave LPIPS: 0.2638
+26-11-27 08:57:29.783 : batch--10--> PSNR: 26.5923dB; LPIPS: 0.2534; ave LPIPS: 0.2628
+26-11-27 08:58:38.453 : batch--11--> PSNR: 25.8001dB; LPIPS: 0.3264; ave LPIPS: 0.2686
+26-11-27 08:59:47.018 : batch--12--> PSNR: 27.0542dB; LPIPS: 0.3037; ave LPIPS: 0.2715
+26-11-27 09:00:55.733 : batch--13--> PSNR: 26.4813dB; LPIPS: 0.2511; ave LPIPS: 0.2699
+26-11-27 09:02:06.345 : batch--14--> PSNR: 26.4467dB; LPIPS: 0.2333; ave LPIPS: 0.2673
+26-11-27 09:03:14.473 : batch--15--> PSNR: 28.5325dB; LPIPS: 0.3059; ave LPIPS: 0.2699
+26-11-27 09:04:22.354 : batch--16--> PSNR: 27.7609dB; LPIPS: 0.2523; ave LPIPS: 0.2688
+26-11-27 09:05:31.009 : batch--17--> PSNR: 27.6507dB; LPIPS: 0.2306; ave LPIPS: 0.2665
+26-11-27 09:06:39.299 : batch--18--> PSNR: 27.5036dB; LPIPS: 0.2380; ave LPIPS: 0.2650
+26-11-27 09:07:46.973 : batch--19--> PSNR: 26.7743dB; LPIPS: 0.2311; ave LPIPS: 0.2632
+26-11-27 09:08:54.959 : batch--20--> PSNR: 26.8854dB; LPIPS: 0.2349; ave LPIPS: 0.2618
+26-11-27 09:08:55.134 : -----------> Average PSNR(RGB) of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 26.6570 dB
+26-11-27 09:08:55.134 : -----------> Average PSNR(Y) of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 31.8788 dB
+26-11-27 09:08:55.134 : -----------> Average LPIPS of (ffhq_val_100_images) scale factor: (1), sigma: (0.050): 0.2618
+26-11-27 09:08:55.136 : -----------> Average PSNR of (ffhq_val_100_images) 26.6570 dB
+26-11-27 09:08:55.137 : -----------> Average PSNR-Y of (ffhq_val_100_images) 31.8788 dB
+26-11-27 09:08:55.137 : -----------> Average LPIPS of (ffhq_val_100_images) 0.2618

@@ -1,0 +1,19 @@
+{
+  "description": "Planned experiments. Status values are updated only by the pipeline (see logs/progress_manifest.json); nothing listed here has been executed yet.",
+  "original_reproduction": {
+    "code": "original_diffpir/main_ddpir.py @ 2a9898129a1b274131b98746e5b364bc20adc1e1 (unmodified)",
+    "model": "diffusion_ffhq_10m", "seed": 42,
+    "demo": {"images": "testsets/demo_test (5 FFHQ images)", "tasks": ["deblur_gaussian", "deblur_motion", "sr_x4", "inpaint_box", "inpaint_random"], "status": "pending"},
+    "benchmark": {"images": "FFHQ val 100 (user-provided)", "status": "pending (optional)"},
+    "metrics": ["PSNR (RGB and Y)", "LPIPS (VGG)", "FID (benchmark only)"]
+  },
+  "seismic": {
+    "datasets": ["marmousi2", "bp2004", "alaska_31_81", "viking_graben", "teapot_dome", "f3_netherlands"],
+    "tasks": {"denoise_gaussian": "white Gaussian sigma=0.10", "denoise_bandlimited": "5-60 Hz coloured noise sigma=0.10 (full)", "missing_traces_random": "50% random traces removed", "missing_traces_gap": "15% contiguous gap (full)"},
+    "methods": ["degraded", "bandpass", "fx_decon", "linear_interp", "pocs", "diffpir_zeroshot (FFHQ prior)", "diffpir_seismic (trained prior)"],
+    "diffpir": {"nfe": 100, "lambda": 1.0, "zeta": 0.3, "eta": 0.0, "skip": "quad", "final_output": "x0 + final data step"},
+    "ablations_full": {"nfe": [20, 50, 100], "lambda": [0.5, 1.0, 4.0], "final_output": "official"},
+    "field": "genuine field denoising with no-reference diagnostics (real datasets)",
+    "profiles": {"smoke_test": "pending", "quick_experiment": "pending", "full_experiment": "pending"}
+  }
+}

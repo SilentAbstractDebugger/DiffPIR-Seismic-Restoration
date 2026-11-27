@@ -1,0 +1,16 @@
+{
+  "profile": "smoke_test",
+  "methods": [
+    "degraded",
+    "baseline",
+    "diffpir_seismic"
+  ],
+  "datasets": [
+    "marmousi2"
+  ],
+  "runs": [
+    "results/synthetic/smoke_test/marmousi2/denoise_gaussian/sec0",
+    "results/synthetic/smoke_test/marmousi2/missing_traces_random/sec0"
+  ],
+  "skipped": []
+}

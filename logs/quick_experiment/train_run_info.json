@@ -1,0 +1,84 @@
+{
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "hostname": "ee6ff01d3402",
+    "time": "2026-11-27 04:44:46",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "cudnn": 92800,
+    "gpu": "Tesla T4",
+    "gpu_mem_gb": 14.6,
+    "gpu_capability": "7.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "segyio": "unknown",
+    "skimage": "0.25.2",
+    "cv2": "4.14.0",
+    "matplotlib": "3.10.0",
+    "lpips": "unknown",
+    "yaml": "6.0.3",
+    "slurm_job_id": null
+  },
+  "model_cfg": {
+    "image_size": 128,
+    "in_channels": 1,
+    "num_channels": 64,
+    "num_res_blocks": 2,
+    "attention_resolutions": "16",
+    "channel_mult": "1,2,2,4",
+    "num_heads": 4,
+    "num_head_channels": 32,
+    "dropout": 0.1,
+    "learn_sigma": false,
+    "use_scale_shift_norm": true,
+    "resblock_updown": true,
+    "use_fp16": false
+  },
+  "training_cfg": {
+    "batch_size": 16,
+    "grad_accum": 1,
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "warmup_steps": 500,
+    "max_steps": 30000,
+    "ema_decay": 0.9999,
+    "amp": "none",
+    "grad_clip": 1.0,
+    "num_workers": 2,
+    "log_every": 50,
+    "val_every": 1000,
+    "ckpt_every": 500,
+    "time_budget_hours": 22.5,
+    "val_batches": 20,
+    "resume": "auto",
+    "save_ema": true
+  },
+  "datasets": [
+    "marmousi2",
+    "bp2004",
+    "utah_forge_2d",
+    "viking_graben",
+    "utah_forge_3d",
+    "f3_netherlands"
+  ],
+  "patch_counts": {
+    "train": {
+      "marmousi2": 510,
+      "bp2004": 840,
+      "utah_forge_2d": 240,
+      "viking_graben": 2160,
+      "utah_forge_3d": 3015,
+      "f3_netherlands": 8100
+    },
+    "val": {
+      "marmousi2": 105,
+      "bp2004": 180,
+      "utah_forge_2d": 75,
+      "viking_graben": 720,
+      "utah_forge_3d": 1035,
+      "f3_netherlands": 1740
+    }
+  }
+}

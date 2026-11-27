@@ -1,0 +1,295 @@
+2026-11-26 15:56:20 | INFO | train | datasets=['marmousi2', 'bp2004', 'viking_graben', 'f3_netherlands'] train patches={'marmousi2': 510, 'bp2004': 840, 'viking_graben': 2880, 'f3_netherlands': 8100} val patches={'marmousi2': 105, 'bp2004': 180, 'viking_graben': 0, 'f3_netherlands': 1740}
+2026-11-26 15:56:22 | INFO | train | Starting fresh training run
+2026-11-26 15:56:22 | INFO | train | model params: 20.72 M | device cuda | amp torch.float16
+2026-11-26 15:57:13 | INFO | train | datasets=['marmousi2', 'bp2004', 'viking_graben', 'f3_netherlands'] train patches={'marmousi2': 510, 'bp2004': 840, 'viking_graben': 2880, 'f3_netherlands': 8100} val patches={'marmousi2': 105, 'bp2004': 180, 'viking_graben': 0, 'f3_netherlands': 1740}
+2026-11-26 15:57:15 | INFO | train | Starting fresh training run
+2026-11-26 15:57:15 | INFO | train | model params: 20.72 M | device cuda | amp None
+2026-11-26 15:57:18 | INFO | train | step      10 | loss 1.00081 | lr 2.00e-06 | 15 samples/s | gpu 2.1 GB
+2026-11-26 15:57:20 | INFO | train | step      20 | loss 0.99841 | lr 4.00e-06 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:22 | INFO | train | step      30 | loss 0.98875 | lr 6.00e-06 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:24 | INFO | train | step      40 | loss 0.98044 | lr 8.00e-06 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:27 | INFO | train | step      50 | loss 0.96783 | lr 1.00e-05 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:28 | INFO | train | VALIDATION step 50: {'val_loss': 0.9727376967668533, 'val_x0_psnr_t100_400': 7.9027254257475095}
+2026-11-26 15:57:30 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-26 15:57:36 | INFO | train | step      60 | loss 0.94713 | lr 1.20e-05 | 4 samples/s | gpu 2.1 GB
+2026-11-26 15:57:38 | INFO | train | step      70 | loss 0.92961 | lr 1.40e-05 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:40 | INFO | train | step      80 | loss 0.89367 | lr 1.60e-05 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:42 | INFO | train | step      90 | loss 0.85924 | lr 1.80e-05 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:44 | INFO | train | step     100 | loss 0.81881 | lr 2.00e-05 | 20 samples/s | gpu 2.1 GB
+2026-11-26 15:57:46 | INFO | train | VALIDATION step 100: {'val_loss': 0.8574182838201523, 'val_x0_psnr_t100_400': 8.072581440952735}
+2026-11-26 15:57:51 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-26 15:57:59 | INFO | train | Training finished at step 100. Best val loss 0.85742
+2026-11-26 15:58:34 | INFO | train | datasets=['marmousi2', 'bp2004', 'viking_graben', 'f3_netherlands'] train patches={'marmousi2': 510, 'bp2004': 840, 'viking_graben': 2880, 'f3_netherlands': 8100} val patches={'marmousi2': 105, 'bp2004': 180, 'viking_graben': 0, 'f3_netherlands': 1740}
+2026-11-26 15:58:35 | INFO | train | Starting fresh training run
+2026-11-26 15:58:35 | INFO | train | model params: 20.72 M | device cuda | amp None
+2026-11-26 15:58:44 | INFO | train | step      10 | loss 0.99834 | lr 2.00e-06 | 21 samples/s | gpu 7.3 GB
+2026-11-26 15:58:51 | INFO | train | step      20 | loss 0.99674 | lr 4.00e-06 | 23 samples/s | gpu 7.3 GB
+2026-11-26 15:58:57 | INFO | train | step      30 | loss 0.99022 | lr 6.00e-06 | 23 samples/s | gpu 7.3 GB
+2026-11-26 15:59:04 | INFO | train | step      40 | loss 0.98161 | lr 8.00e-06 | 23 samples/s | gpu 7.3 GB
+2026-11-26 15:59:11 | INFO | train | step      50 | loss 0.96824 | lr 1.00e-05 | 23 samples/s | gpu 7.3 GB
+2026-11-26 15:59:16 | INFO | train | VALIDATION step 50: {'val_loss': 0.9687031298875809, 'val_x0_psnr_t100_400': 9.07690705587295}
+2026-11-26 15:59:18 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-26 15:59:30 | INFO | train | step      60 | loss 0.95038 | lr 1.20e-05 | 9 samples/s | gpu 7.3 GB
+2026-11-26 15:59:37 | INFO | train | step      70 | loss 0.92468 | lr 1.40e-05 | 22 samples/s | gpu 7.3 GB
+2026-11-26 15:59:44 | INFO | train | step      80 | loss 0.89431 | lr 1.60e-05 | 22 samples/s | gpu 7.3 GB
+2026-11-26 15:59:51 | INFO | train | step      90 | loss 0.85617 | lr 1.80e-05 | 22 samples/s | gpu 7.3 GB
+2026-11-26 15:59:59 | INFO | train | step     100 | loss 0.81320 | lr 2.00e-05 | 22 samples/s | gpu 7.3 GB
+2026-11-26 16:00:04 | INFO | train | VALIDATION step 100: {'val_loss': 0.8362014412879943, 'val_x0_psnr_t100_400': 9.317346925458654}
+2026-11-26 16:00:06 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-26 16:00:13 | INFO | train | Training finished at step 100. Best val loss 0.83620
+2026-11-27 04:44:43 | INFO | train | datasets=['marmousi2', 'bp2004', 'utah_forge_2d', 'viking_graben', 'utah_forge_3d', 'f3_netherlands'] train patches={'marmousi2': 510, 'bp2004': 840, 'utah_forge_2d': 240, 'viking_graben': 2160, 'utah_forge_3d': 3015, 'f3_netherlands': 8100} val patches={'marmousi2': 105, 'bp2004': 180, 'utah_forge_2d': 75, 'viking_graben': 720, 'utah_forge_3d': 1035, 'f3_netherlands': 1740}
+2026-11-27 04:44:46 | INFO | train | RESUMED from /content/DiffPIR_Seismic_Project/checkpoints/training_state/quick_experiment/latest.pt at step 18500 (best val 0.01571)
+2026-11-27 04:44:46 | INFO | train | model params: 20.72 M | device cuda | amp None
+2026-11-27 04:45:24 | INFO | train | step   18550 | loss 0.01733 | lr 1.00e-04 | 22 samples/s | gpu 7.3 GB
+2026-11-27 04:46:00 | INFO | train | step   18600 | loss 0.01842 | lr 1.00e-04 | 22 samples/s | gpu 7.3 GB
+2026-11-27 04:46:39 | INFO | train | step   18650 | loss 0.01520 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:47:18 | INFO | train | step   18700 | loss 0.01924 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:47:57 | INFO | train | step   18750 | loss 0.01948 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:48:36 | INFO | train | step   18800 | loss 0.02046 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:49:14 | INFO | train | step   18850 | loss 0.02016 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:49:54 | INFO | train | step   18900 | loss 0.01892 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:50:33 | INFO | train | step   18950 | loss 0.01927 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:51:12 | INFO | train | step   19000 | loss 0.01957 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:51:17 | INFO | train | VALIDATION step 19000: {'val_loss': 0.015632740517321508, 'val_x0_psnr_t100_400': 29.877968021137605}
+2026-11-27 04:51:19 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 04:52:03 | INFO | train | step   19050 | loss 0.01666 | lr 1.00e-04 | 16 samples/s | gpu 7.3 GB
+2026-11-27 04:52:42 | INFO | train | step   19100 | loss 0.01809 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:53:21 | INFO | train | step   19150 | loss 0.02066 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:54:00 | INFO | train | step   19200 | loss 0.01913 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:54:39 | INFO | train | step   19250 | loss 0.02207 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:55:18 | INFO | train | step   19300 | loss 0.01471 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:55:57 | INFO | train | step   19350 | loss 0.01906 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:56:36 | INFO | train | step   19400 | loss 0.01957 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:57:15 | INFO | train | step   19450 | loss 0.02076 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:57:54 | INFO | train | step   19500 | loss 0.01798 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 04:58:35 | INFO | train | step   19550 | loss 0.01790 | lr 1.00e-04 | 19 samples/s | gpu 7.3 GB
+2026-11-27 04:59:14 | INFO | train | step   19600 | loss 0.01947 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 04:59:53 | INFO | train | step   19650 | loss 0.01875 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:00:33 | INFO | train | step   19700 | loss 0.01861 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:01:12 | INFO | train | step   19750 | loss 0.01901 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:01:51 | INFO | train | step   19800 | loss 0.01723 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:02:30 | INFO | train | step   19850 | loss 0.01806 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:03:08 | INFO | train | step   19900 | loss 0.01641 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:03:47 | INFO | train | step   19950 | loss 0.01845 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:04:27 | INFO | train | step   20000 | loss 0.01806 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:04:32 | INFO | train | VALIDATION step 20000: {'val_loss': 0.015500338985293637, 'val_x0_psnr_t100_400': 29.899800926011046}
+2026-11-27 05:04:35 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 05:05:16 | INFO | train | step   20050 | loss 0.02135 | lr 1.00e-04 | 16 samples/s | gpu 7.3 GB
+2026-11-27 05:05:55 | INFO | train | step   20100 | loss 0.01462 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:06:34 | INFO | train | step   20150 | loss 0.01774 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:07:13 | INFO | train | step   20200 | loss 0.01888 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:07:52 | INFO | train | step   20250 | loss 0.01819 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:08:31 | INFO | train | step   20300 | loss 0.01697 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:09:11 | INFO | train | step   20350 | loss 0.01867 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:09:50 | INFO | train | step   20400 | loss 0.01688 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:10:29 | INFO | train | step   20450 | loss 0.01927 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:11:08 | INFO | train | step   20500 | loss 0.01657 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:11:50 | INFO | train | step   20550 | loss 0.01739 | lr 1.00e-04 | 19 samples/s | gpu 7.3 GB
+2026-11-27 05:12:29 | INFO | train | step   20600 | loss 0.01848 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:13:08 | INFO | train | step   20650 | loss 0.01883 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:13:47 | INFO | train | step   20700 | loss 0.01981 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:14:26 | INFO | train | step   20750 | loss 0.01628 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:15:05 | INFO | train | step   20800 | loss 0.01932 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:15:44 | INFO | train | step   20850 | loss 0.01744 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:16:23 | INFO | train | step   20900 | loss 0.01931 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:17:02 | INFO | train | step   20950 | loss 0.01710 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:17:42 | INFO | train | step   21000 | loss 0.01869 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:17:47 | INFO | train | VALIDATION step 21000: {'val_loss': 0.015410064561729086, 'val_x0_psnr_t100_400': 29.946930049825802}
+2026-11-27 05:17:49 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 05:18:31 | INFO | train | step   21050 | loss 0.01736 | lr 1.00e-04 | 16 samples/s | gpu 7.3 GB
+2026-11-27 05:19:10 | INFO | train | step   21100 | loss 0.02003 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:19:49 | INFO | train | step   21150 | loss 0.01847 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:20:28 | INFO | train | step   21200 | loss 0.01749 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:21:07 | INFO | train | step   21250 | loss 0.01605 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:21:46 | INFO | train | step   21300 | loss 0.01636 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:22:25 | INFO | train | step   21350 | loss 0.02109 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:23:04 | INFO | train | step   21400 | loss 0.01813 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:23:43 | INFO | train | step   21450 | loss 0.01905 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:24:22 | INFO | train | step   21500 | loss 0.01957 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:25:09 | INFO | train | step   21550 | loss 0.02045 | lr 1.00e-04 | 17 samples/s | gpu 7.3 GB
+2026-11-27 05:25:47 | INFO | train | step   21600 | loss 0.01792 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:26:26 | INFO | train | step   21650 | loss 0.01549 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:27:05 | INFO | train | step   21700 | loss 0.01476 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:27:44 | INFO | train | step   21750 | loss 0.01718 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:28:24 | INFO | train | step   21800 | loss 0.02141 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:29:03 | INFO | train | step   21850 | loss 0.01728 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:29:42 | INFO | train | step   21900 | loss 0.01736 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:30:22 | INFO | train | step   21950 | loss 0.01954 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:31:01 | INFO | train | step   22000 | loss 0.01540 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:31:06 | INFO | train | VALIDATION step 22000: {'val_loss': 0.015336504998413148, 'val_x0_psnr_t100_400': 29.949283965331887}
+2026-11-27 05:31:09 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 05:31:52 | INFO | train | step   22050 | loss 0.01668 | lr 1.00e-04 | 15 samples/s | gpu 7.3 GB
+2026-11-27 05:32:31 | INFO | train | step   22100 | loss 0.01934 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:33:10 | INFO | train | step   22150 | loss 0.01938 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:33:49 | INFO | train | step   22200 | loss 0.01870 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:34:28 | INFO | train | step   22250 | loss 0.01685 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:35:07 | INFO | train | step   22300 | loss 0.01613 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:35:47 | INFO | train | step   22350 | loss 0.01646 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:36:26 | INFO | train | step   22400 | loss 0.01604 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:37:05 | INFO | train | step   22450 | loss 0.01778 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:37:44 | INFO | train | step   22500 | loss 0.01781 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:38:25 | INFO | train | step   22550 | loss 0.02076 | lr 1.00e-04 | 19 samples/s | gpu 7.3 GB
+2026-11-27 05:39:04 | INFO | train | step   22600 | loss 0.01871 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:39:43 | INFO | train | step   22650 | loss 0.01865 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:40:23 | INFO | train | step   22700 | loss 0.01686 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:41:02 | INFO | train | step   22750 | loss 0.01886 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:41:41 | INFO | train | step   22800 | loss 0.01722 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:42:21 | INFO | train | step   22850 | loss 0.02031 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:43:00 | INFO | train | step   22900 | loss 0.01577 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:43:39 | INFO | train | step   22950 | loss 0.01612 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:44:18 | INFO | train | step   23000 | loss 0.01443 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:44:23 | INFO | train | VALIDATION step 23000: {'val_loss': 0.015268013891181908, 'val_x0_psnr_t100_400': 29.95857767550615}
+2026-11-27 05:44:25 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 05:45:08 | INFO | train | step   23050 | loss 0.01757 | lr 1.00e-04 | 16 samples/s | gpu 7.3 GB
+2026-11-27 05:45:46 | INFO | train | step   23100 | loss 0.01570 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:46:26 | INFO | train | step   23150 | loss 0.02126 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:47:05 | INFO | train | step   23200 | loss 0.01985 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:47:44 | INFO | train | step   23250 | loss 0.01832 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:48:23 | INFO | train | step   23300 | loss 0.01682 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:49:02 | INFO | train | step   23350 | loss 0.01862 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:49:41 | INFO | train | step   23400 | loss 0.01389 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:50:20 | INFO | train | step   23450 | loss 0.01981 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:50:59 | INFO | train | step   23500 | loss 0.01849 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:51:45 | INFO | train | step   23550 | loss 0.02002 | lr 1.00e-04 | 18 samples/s | gpu 7.3 GB
+2026-11-27 05:52:23 | INFO | train | step   23600 | loss 0.01807 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:53:03 | INFO | train | step   23650 | loss 0.01794 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:53:42 | INFO | train | step   23700 | loss 0.01872 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:54:21 | INFO | train | step   23750 | loss 0.02021 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:55:00 | INFO | train | step   23800 | loss 0.01886 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:55:39 | INFO | train | step   23850 | loss 0.01757 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 05:56:18 | INFO | train | step   23900 | loss 0.01774 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:56:57 | INFO | train | step   23950 | loss 0.02026 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:57:36 | INFO | train | step   24000 | loss 0.01969 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:57:41 | INFO | train | VALIDATION step 24000: {'val_loss': 0.015170428199780872, 'val_x0_psnr_t100_400': 29.97575785857095}
+2026-11-27 05:57:44 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 05:58:26 | INFO | train | step   24050 | loss 0.01617 | lr 1.00e-04 | 16 samples/s | gpu 7.3 GB
+2026-11-27 05:59:05 | INFO | train | step   24100 | loss 0.01851 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 05:59:44 | INFO | train | step   24150 | loss 0.02133 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:00:23 | INFO | train | step   24200 | loss 0.01640 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:01:02 | INFO | train | step   24250 | loss 0.01677 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:01:41 | INFO | train | step   24300 | loss 0.01667 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:02:20 | INFO | train | step   24350 | loss 0.01966 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:03:00 | INFO | train | step   24400 | loss 0.01988 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:03:39 | INFO | train | step   24450 | loss 0.01723 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:04:18 | INFO | train | step   24500 | loss 0.01819 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:05:01 | INFO | train | step   24550 | loss 0.01713 | lr 1.00e-04 | 18 samples/s | gpu 7.3 GB
+2026-11-27 06:05:40 | INFO | train | step   24600 | loss 0.01630 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:06:19 | INFO | train | step   24650 | loss 0.01537 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:06:59 | INFO | train | step   24700 | loss 0.01912 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:07:38 | INFO | train | step   24750 | loss 0.01786 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:08:17 | INFO | train | step   24800 | loss 0.02118 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:08:56 | INFO | train | step   24850 | loss 0.01571 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:09:35 | INFO | train | step   24900 | loss 0.01885 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:10:14 | INFO | train | step   24950 | loss 0.01622 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:10:53 | INFO | train | step   25000 | loss 0.01479 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:10:59 | INFO | train | VALIDATION step 25000: {'val_loss': 0.015104928657819983, 'val_x0_psnr_t100_400': 29.97695697445563}
+2026-11-27 06:11:01 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 06:11:48 | INFO | train | step   25050 | loss 0.01421 | lr 1.00e-04 | 14 samples/s | gpu 7.3 GB
+2026-11-27 06:12:27 | INFO | train | step   25100 | loss 0.01724 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:13:06 | INFO | train | step   25150 | loss 0.01597 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:13:45 | INFO | train | step   25200 | loss 0.01774 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:14:24 | INFO | train | step   25250 | loss 0.02127 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:15:04 | INFO | train | step   25300 | loss 0.02093 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:15:43 | INFO | train | step   25350 | loss 0.01781 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:16:21 | INFO | train | step   25400 | loss 0.01885 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:17:00 | INFO | train | step   25450 | loss 0.01773 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:17:39 | INFO | train | step   25500 | loss 0.01866 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:18:21 | INFO | train | step   25550 | loss 0.01839 | lr 1.00e-04 | 19 samples/s | gpu 7.3 GB
+2026-11-27 06:19:00 | INFO | train | step   25600 | loss 0.01575 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:19:39 | INFO | train | step   25650 | loss 0.01766 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:20:18 | INFO | train | step   25700 | loss 0.01784 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:20:57 | INFO | train | step   25750 | loss 0.01839 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:21:36 | INFO | train | step   25800 | loss 0.01879 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:22:15 | INFO | train | step   25850 | loss 0.01742 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:22:54 | INFO | train | step   25900 | loss 0.01608 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:23:36 | INFO | train | step   25950 | loss 0.01668 | lr 1.00e-04 | 19 samples/s | gpu 7.3 GB
+2026-11-27 06:24:15 | INFO | train | step   26000 | loss 0.01999 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:24:22 | INFO | train | VALIDATION step 26000: {'val_loss': 0.014991075833677314, 'val_x0_psnr_t100_400': 29.986988450612518}
+2026-11-27 06:24:31 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 06:25:17 | INFO | train | step   26050 | loss 0.01873 | lr 1.00e-04 | 13 samples/s | gpu 7.3 GB
+2026-11-27 06:25:56 | INFO | train | step   26100 | loss 0.01984 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:26:35 | INFO | train | step   26150 | loss 0.01972 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:27:14 | INFO | train | step   26200 | loss 0.01494 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:27:53 | INFO | train | step   26250 | loss 0.01632 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:28:32 | INFO | train | step   26300 | loss 0.01772 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:29:11 | INFO | train | step   26350 | loss 0.01714 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:29:50 | INFO | train | step   26400 | loss 0.01892 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:30:29 | INFO | train | step   26450 | loss 0.01557 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:31:08 | INFO | train | step   26500 | loss 0.01685 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:31:56 | INFO | train | step   26550 | loss 0.01647 | lr 1.00e-04 | 17 samples/s | gpu 7.3 GB
+2026-11-27 06:32:35 | INFO | train | step   26600 | loss 0.01772 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:33:14 | INFO | train | step   26650 | loss 0.01512 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:33:53 | INFO | train | step   26700 | loss 0.02003 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:34:32 | INFO | train | step   26750 | loss 0.02279 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:35:11 | INFO | train | step   26800 | loss 0.01761 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:35:50 | INFO | train | step   26850 | loss 0.01817 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:36:29 | INFO | train | step   26900 | loss 0.01742 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:37:09 | INFO | train | step   26950 | loss 0.01852 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:37:48 | INFO | train | step   27000 | loss 0.01571 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:37:54 | INFO | train | VALIDATION step 27000: {'val_loss': 0.014912424668000312, 'val_x0_psnr_t100_400': 30.015737724904064}
+2026-11-27 06:37:56 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 06:38:44 | INFO | train | step   27050 | loss 0.01646 | lr 1.00e-04 | 14 samples/s | gpu 7.3 GB
+2026-11-27 06:39:23 | INFO | train | step   27100 | loss 0.01725 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:40:02 | INFO | train | step   27150 | loss 0.01645 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:40:41 | INFO | train | step   27200 | loss 0.01654 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:41:20 | INFO | train | step   27250 | loss 0.01864 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:41:59 | INFO | train | step   27300 | loss 0.01633 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:42:39 | INFO | train | step   27350 | loss 0.01826 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:43:17 | INFO | train | step   27400 | loss 0.02048 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:43:56 | INFO | train | step   27450 | loss 0.01579 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:44:35 | INFO | train | step   27500 | loss 0.01582 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:45:19 | INFO | train | step   27550 | loss 0.01961 | lr 1.00e-04 | 18 samples/s | gpu 7.3 GB
+2026-11-27 06:45:58 | INFO | train | step   27600 | loss 0.02019 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:46:37 | INFO | train | step   27650 | loss 0.01766 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:47:16 | INFO | train | step   27700 | loss 0.01895 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:47:55 | INFO | train | step   27750 | loss 0.01866 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:48:34 | INFO | train | step   27800 | loss 0.02193 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:49:13 | INFO | train | step   27850 | loss 0.01709 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:49:52 | INFO | train | step   27900 | loss 0.01766 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:50:31 | INFO | train | step   27950 | loss 0.01905 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:51:10 | INFO | train | step   28000 | loss 0.01950 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:51:16 | INFO | train | VALIDATION step 28000: {'val_loss': 0.014874347893055528, 'val_x0_psnr_t100_400': 30.018952291708075}
+2026-11-27 06:51:23 | INFO | train | new best EMA checkpoint -> /content/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment/ema_best.pt
+2026-11-27 06:52:08 | INFO | train | step   28050 | loss 0.01701 | lr 1.00e-04 | 14 samples/s | gpu 7.3 GB
+2026-11-27 06:52:46 | INFO | train | step   28100 | loss 0.01751 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:53:25 | INFO | train | step   28150 | loss 0.01822 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:54:04 | INFO | train | step   28200 | loss 0.01599 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:54:43 | INFO | train | step   28250 | loss 0.01439 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:55:23 | INFO | train | step   28300 | loss 0.02001 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 06:56:01 | INFO | train | step   28350 | loss 0.01688 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:56:40 | INFO | train | step   28400 | loss 0.01627 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:57:19 | INFO | train | step   28450 | loss 0.01798 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:57:58 | INFO | train | step   28500 | loss 0.02080 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 06:58:42 | INFO | train | step   28550 | loss 0.01768 | lr 1.00e-04 | 18 samples/s | gpu 7.3 GB
+2026-11-27 06:59:21 | INFO | train | step   28600 | loss 0.01790 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:00:00 | INFO | train | step   28650 | loss 0.01719 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:00:39 | INFO | train | step   28700 | loss 0.01883 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:01:18 | INFO | train | step   28750 | loss 0.02013 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:01:57 | INFO | train | step   28800 | loss 0.01645 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:02:36 | INFO | train | step   28850 | loss 0.01781 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:03:15 | INFO | train | step   28900 | loss 0.01906 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:03:54 | INFO | train | step   28950 | loss 0.01895 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:04:33 | INFO | train | step   29000 | loss 0.01583 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:04:39 | INFO | train | VALIDATION step 29000: {'val_loss': 0.014898603387700859, 'val_x0_psnr_t100_400': 30.03732698728598}
+2026-11-27 07:05:21 | INFO | train | step   29050 | loss 0.01650 | lr 1.00e-04 | 17 samples/s | gpu 7.3 GB
+2026-11-27 07:06:00 | INFO | train | step   29100 | loss 0.01650 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:06:39 | INFO | train | step   29150 | loss 0.01703 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:07:18 | INFO | train | step   29200 | loss 0.02085 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:07:57 | INFO | train | step   29250 | loss 0.01596 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:08:36 | INFO | train | step   29300 | loss 0.01927 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:09:16 | INFO | train | step   29350 | loss 0.01813 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:09:55 | INFO | train | step   29400 | loss 0.01824 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:10:34 | INFO | train | step   29450 | loss 0.01776 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:11:13 | INFO | train | step   29500 | loss 0.01756 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:12:47 | INFO | train | step   29550 | loss 0.01704 | lr 1.00e-04 | 9 samples/s | gpu 7.3 GB
+2026-11-27 07:13:26 | INFO | train | step   29600 | loss 0.01964 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:14:05 | INFO | train | step   29650 | loss 0.01924 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:14:44 | INFO | train | step   29700 | loss 0.01918 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:15:23 | INFO | train | step   29750 | loss 0.01713 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:16:02 | INFO | train | step   29800 | loss 0.02011 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:16:41 | INFO | train | step   29850 | loss 0.01847 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:17:21 | INFO | train | step   29900 | loss 0.01705 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:18:00 | INFO | train | step   29950 | loss 0.01797 | lr 1.00e-04 | 20 samples/s | gpu 7.3 GB
+2026-11-27 07:18:39 | INFO | train | step   30000 | loss 0.01995 | lr 1.00e-04 | 21 samples/s | gpu 7.3 GB
+2026-11-27 07:18:44 | INFO | train | VALIDATION step 30000: {'val_loss': 0.014974236543639562, 'val_x0_psnr_t100_400': 30.042537680753647}
+2026-11-27 07:19:00 | INFO | train | Training finished at step 30000. Best val loss 0.01487

@@ -1,0 +1,32 @@
+# Original-paper reproduction (runs the UNMODIFIED official scripts in original_diffpir/).
+# Values below are copied from the official configs/*.yaml at commit 2a98981 and the paper.
+stage: original_reproduction
+original:
+  model_name: diffusion_ffhq_10m
+  demo_testset: demo_test            # 5 FFHQ images shipped in the official repo
+  benchmark_testset: ffhq_val_100    # needs the 100 FFHQ images you place in original_diffpir/testsets/ffhq_val_100/
+  noise_level_img: 12.75             # = 0.05 on [0,1] scale, as in the paper's noisy experiments
+  batch_size: 5
+  calc_LPIPS: true
+  iter_num_override: null          # tests only; leave null for real reproduction runs
+  # Hyper-parameters from the paper (arXiv 2305.08995v1, hyper-parameter tables; FFHQ). The unmodified
+  # main_ddpir.py multiplies its config values: deblur lambda_x7 and zeta_x3, SR sweeps lambda_ x 2..12,
+  # inpaint uses them as-is. The `set` values below are chosen so the EFFECTIVE values equal the paper's.
+  tasks:
+    deblur_gaussian: {base: deblur.yaml, set: {blur_mode: Gaussian, lambda_: 1.0, zeta: 0.1}, paper: {nfe: 100, lambda: 7.0, zeta: 0.3}}
+    deblur_motion:   {base: deblur.yaml, set: {blur_mode: motion, lambda_: 1.0, zeta: 0.1333333333}, paper: {nfe: 100, lambda: 7.0, zeta: 0.4}}
+    sr_x4:           {base: sisr.yaml,   set: {sf: 4, sr_mode: blur, lambda_: 1.0, zeta: 0.2}, paper: {nfe: 100, lambda: 8.0, zeta: 0.2}}
+    inpaint_box:     {base: inpaint.yaml, set: {mask_type: box, noise_level_img: 0, lambda_: 6.0, zeta: 1.0}, paper: {nfe: 20, lambda: 6.0, zeta: 1.0}}
+    inpaint_random:  {base: inpaint.yaml, set: {mask_type: random, noise_level_img: 0, lambda_: 3.0, zeta: 1.0}, paper: {nfe: 20, lambda: 3.0, zeta: 1.0}}
+  # Published FFHQ numbers (official README tables = paper Tables 1-2). sigma=0.05 rows: 100 NFEs; inpainting: 20 NFEs, noiseless.
+  published_ffhq:
+    deblur_gaussian: {psnr: 27.36, lpips: 0.236, fid: 59.65, nfe: 100, sigma: 0.05}
+    deblur_motion:   {psnr: 26.57, lpips: 0.255, fid: 65.78, nfe: 100, sigma: 0.05}
+    sr_x4:           {psnr: 26.64, lpips: 0.260, fid: 65.77, nfe: 100, sigma: 0.05}
+    inpaint_box:     {lpips: 0.117, fid: 35.72, nfe: 20, sigma: 0.0}
+    inpaint_random:  {psnr: 34.03, lpips: 0.116, fid: 30.81, nfe: 20, sigma: 0.0}
+  paper_settings_note: >
+    Paper: 100 FFHQ validation images, sigma_n=0.05 (noisy) / 0 (noiseless), Gaussian blur 61x61 std 3.0,
+    motion blur 61x61 intensity 0.5, x4 bicubic SR, 128x128 box and 50% random masks. The official code draws
+    the Gaussian-blur std per image as 3.0 x |2u+1| (u ~ U[0,1)), i.e. between 3 and 9; we run the official code
+    as published and report this difference.

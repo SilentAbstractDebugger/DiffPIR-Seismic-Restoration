@@ -1,0 +1,37 @@
+{
+  "made": [
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_sections.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_sections.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_zoom.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_zoom.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_trace.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_trace.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_spectrum.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_spectrum.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_sections.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_sections.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_zoom.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_zoom.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_trace.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_trace.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_spectrum.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/marmousi2/missing_traces_random_sec0_spectrum.pdf",
+    "/content/DiffPIR_Seismic_Project/results/training_curves/smoke_test/training_curves.png",
+    "/content/DiffPIR_Seismic_Project/results/training_curves/smoke_test/training_curves.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/denoise_gaussian_snr_mean.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/denoise_gaussian_snr_mean.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/denoise_gaussian_ssim_mean.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/denoise_gaussian_ssim_mean.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/missing_traces_random_snr_mean.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/missing_traces_random_snr_mean.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/missing_traces_random_ssim_mean.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/missing_traces_random_ssim_mean.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/runtime.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/smoke_test/summary/runtime.pdf",
+    "/content/DiffPIR_Seismic_Project/results/figures/original_paper/original_demo_grid.png",
+    "/content/DiffPIR_Seismic_Project/results/figures/original_paper/original_demo_grid.pdf"
+  ],
+  "pending": [
+    "original reproduction (benchmark) figure"
+  ]
+}

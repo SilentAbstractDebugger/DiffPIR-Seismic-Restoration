@@ -1,0 +1,417 @@
+{
+  "tasks": {
+    "deblur_gaussian": {
+      "status": "completed",
+      "seconds": 1684.4,
+      "runs": [
+        {
+          "eta": 0.0,
+          "zeta": 0.3,
+          "lambda": 7.0,
+          "psnr": 24.4335,
+          "psnr_y": 29.535,
+          "lpips": 0.3029,
+          "matches_paper_setting": true
+        }
+      ],
+      "config": {
+        "task": "deblur",
+        "seed": 42,
+        "noise_level_img": 12.75,
+        "noise_level_model": "noise_level_img",
+        "model_name": "diffusion_ffhq_10m",
+        "testset_name": "ffhq_val_100_images",
+        "num_train_timesteps": 1000,
+        "iter_num": 100,
+        "iter_num_U": 1,
+        "batch_size": 5,
+        "save_L": true,
+        "save_E": true,
+        "lambda_": 1.0,
+        "zeta": 0.1,
+        "sub_1_analytic": true,
+        "log_process": false,
+        "ddim_sample": false,
+        "model_output_type": "pred_xstart",
+        "generate_mode": "DiffPIR",
+        "skip_type": "quad",
+        "eta": 0,
+        "guidance_scale": 1.0,
+        "n_channels": 3,
+        "cwd": "",
+        "calc_LPIPS": true,
+        "beta_start": 0.0001,
+        "beta_end": 0.02,
+        "noise_init_img": "max",
+        "skip_noise_model_t": false,
+        "sf": 1,
+        "use_DIY_kernel": true,
+        "blur_mode": "Gaussian",
+        "kernel_size": 61
+      },
+      "n_images": 100,
+      "published": {
+        "psnr": 27.36,
+        "lpips": 0.236,
+        "fid": 59.65,
+        "nfe": 100,
+        "sigma": 0.05
+      },
+      "paper_hyperparameters": {
+        "nfe": 100,
+        "lambda": 7.0,
+        "zeta": 0.3
+      },
+      "best_lambda_run": {
+        "eta": 0.0,
+        "zeta": 0.3,
+        "lambda": 7.0,
+        "psnr": 24.4335,
+        "psnr_y": 29.535,
+        "lpips": 0.3029,
+        "matches_paper_setting": true
+      },
+      "fid": 77.16263264670783,
+      "fid_note": "FID over 100 images is a high-variance estimate (same protocol size as the paper's subset)."
+    },
+    "deblur_motion": {
+      "status": "completed",
+      "seconds": 1409.0,
+      "runs": [
+        {
+          "eta": 0.0,
+          "zeta": 0.4,
+          "lambda": 7.0,
+          "psnr": 26.657,
+          "psnr_y": 31.8788,
+          "lpips": 0.2618,
+          "matches_paper_setting": true
+        }
+      ],
+      "config": {
+        "task": "deblur",
+        "seed": 42,
+        "noise_level_img": 12.75,
+        "noise_level_model": "noise_level_img",
+        "model_name": "diffusion_ffhq_10m",
+        "testset_name": "ffhq_val_100_images",
+        "num_train_timesteps": 1000,
+        "iter_num": 100,
+        "iter_num_U": 1,
+        "batch_size": 5,
+        "save_L": true,
+        "save_E": true,
+        "lambda_": 1.0,
+        "zeta": 0.1333333333,
+        "sub_1_analytic": true,
+        "log_process": false,
+        "ddim_sample": false,
+        "model_output_type": "pred_xstart",
+        "generate_mode": "DiffPIR",
+        "skip_type": "quad",
+        "eta": 0,
+        "guidance_scale": 1.0,
+        "n_channels": 3,
+        "cwd": "",
+        "calc_LPIPS": true,
+        "beta_start": 0.0001,
+        "beta_end": 0.02,
+        "noise_init_img": "max",
+        "skip_noise_model_t": false,
+        "sf": 1,
+        "use_DIY_kernel": true,
+        "blur_mode": "motion",
+        "kernel_size": 61
+      },
+      "n_images": 100,
+      "published": {
+        "psnr": 26.57,
+        "lpips": 0.255,
+        "fid": 65.78,
+        "nfe": 100,
+        "sigma": 0.05
+      },
+      "paper_hyperparameters": {
+        "nfe": 100,
+        "lambda": 7.0,
+        "zeta": 0.4
+      },
+      "best_lambda_run": {
+        "eta": 0.0,
+        "zeta": 0.4,
+        "lambda": 7.0,
+        "psnr": 26.657,
+        "psnr_y": 31.8788,
+        "lpips": 0.2618,
+        "matches_paper_setting": true
+      },
+      "fid": 62.99339598230881,
+      "fid_note": "FID over 100 images is a high-variance estimate (same protocol size as the paper's subset)."
+    },
+    "sr_x4": {
+      "status": "completed",
+      "seconds": 1317.8,
+      "runs": [
+        {
+          "eta": 0.0,
+          "zeta": 0.2,
+          "lambda": 8.0,
+          "psnr": 25.9905,
+          "psnr_y": 31.2761,
+          "lpips": 0.2803,
+          "matches_paper_setting": true
+        }
+      ],
+      "config": {
+        "task": "sr",
+        "seed": 42,
+        "noise_level_img": 12.75,
+        "noise_level_model": "noise_level_img",
+        "model_name": "diffusion_ffhq_10m",
+        "testset_name": "ffhq_val_100_images",
+        "num_train_timesteps": 1000,
+        "iter_num": 100,
+        "iter_num_U": 1,
+        "batch_size": 5,
+        "save_L": true,
+        "save_E": true,
+        "lambda_": 1.0,
+        "zeta": 0.2,
+        "sub_1_analytic": true,
+        "log_process": false,
+        "ddim_sample": false,
+        "model_output_type": "pred_xstart",
+        "generate_mode": "DiffPIR",
+        "skip_type": "quad",
+        "eta": 0,
+        "guidance_scale": 1.0,
+        "n_channels": 3,
+        "cwd": "",
+        "calc_LPIPS": true,
+        "beta_start": 0.0001,
+        "beta_end": 0.02,
+        "noise_init_img": "max",
+        "skip_noise_model_t": false,
+        "sf": 4,
+        "sr_mode": "blur",
+        "inIter": 1,
+        "gamma": 0.01
+      },
+      "n_images": 100,
+      "published": {
+        "psnr": 26.64,
+        "lpips": 0.26,
+        "fid": 65.77,
+        "nfe": 100,
+        "sigma": 0.05
+      },
+      "paper_hyperparameters": {
+        "nfe": 100,
+        "lambda": 8.0,
+        "zeta": 0.2
+      },
+      "best_lambda_run": {
+        "eta": 0.0,
+        "zeta": 0.2,
+        "lambda": 8.0,
+        "psnr": 25.9905,
+        "psnr_y": 31.2761,
+        "lpips": 0.2803,
+        "matches_paper_setting": true
+      },
+      "fid": 68.97837662161294,
+      "fid_note": "FID over 100 images is a high-variance estimate (same protocol size as the paper's subset)."
+    },
+    "inpaint_box": {
+      "status": "completed",
+      "runs": [
+        {
+          "eta": 0.0,
+          "zeta": 1.0,
+          "lambda": 6.0,
+          "psnr": 22.1135,
+          "psnr_y": 27.0042,
+          "lpips": 0.1245,
+          "matches_paper_setting": true
+        }
+      ],
+      "config": {
+        "task": "inpaint",
+        "seed": 42,
+        "noise_level_img": 0,
+        "noise_level_model": "noise_level_img",
+        "model_name": "diffusion_ffhq_10m",
+        "testset_name": "ffhq_val_100_images",
+        "num_train_timesteps": 1000,
+        "iter_num": 20,
+        "iter_num_U": 1,
+        "batch_size": 5,
+        "save_L": true,
+        "save_E": true,
+        "lambda_": 6.0,
+        "zeta": 1.0,
+        "sub_1_analytic": true,
+        "log_process": false,
+        "ddim_sample": false,
+        "model_output_type": "pred_xstart",
+        "generate_mode": "DiffPIR",
+        "skip_type": "quad",
+        "eta": 0.0,
+        "guidance_scale": 1.0,
+        "n_channels": 3,
+        "cwd": "",
+        "calc_LPIPS": true,
+        "beta_start": 0.0001,
+        "beta_end": 0.02,
+        "noise_init_img": "max",
+        "skip_noise_model_t": false,
+        "sf": 1,
+        "mask_name": "gt_keep_masks/face/000000.png",
+        "load_mask": false,
+        "mask_type": "box",
+        "mask_len_range": [
+          128,
+          129
+        ],
+        "mask_prob_range": [
+          0.5,
+          0.5
+        ],
+        "save_progressive_mask": false
+      },
+      "n_images": 100,
+      "published": {
+        "lpips": 0.117,
+        "fid": 35.72,
+        "nfe": 20,
+        "sigma": 0.0
+      },
+      "paper_hyperparameters": {
+        "nfe": 20,
+        "lambda": 6.0,
+        "zeta": 1.0
+      },
+      "best_lambda_run": {
+        "eta": 0.0,
+        "zeta": 1.0,
+        "lambda": 6.0,
+        "psnr": 22.1135,
+        "psnr_y": 27.0042,
+        "lpips": 0.1245,
+        "matches_paper_setting": true
+      },
+      "fid": 38.67783671223924,
+      "fid_note": "FID over 100 images is a high-variance estimate.",
+      "recovery_note": "Recovered completed official outputs after wrapper folder detection error."
+    },
+    "inpaint_random": {
+      "status": "completed",
+      "seconds": 262.9,
+      "runs": [
+        {
+          "eta": 0.0,
+          "zeta": 1.0,
+          "lambda": 3.0,
+          "psnr": 33.5443,
+          "psnr_y": 38.9043,
+          "lpips": 0.122,
+          "matches_paper_setting": true
+        }
+      ],
+      "config": {
+        "task": "inpaint",
+        "seed": 42,
+        "noise_level_img": 0,
+        "noise_level_model": "noise_level_img",
+        "model_name": "diffusion_ffhq_10m",
+        "testset_name": "ffhq_val_100_images",
+        "num_train_timesteps": 1000,
+        "iter_num": 20,
+        "iter_num_U": 1,
+        "batch_size": 5,
+        "save_L": true,
+        "save_E": true,
+        "lambda_": 3.0,
+        "zeta": 1.0,
+        "sub_1_analytic": true,
+        "log_process": false,
+        "ddim_sample": false,
+        "model_output_type": "pred_xstart",
+        "generate_mode": "DiffPIR",
+        "skip_type": "quad",
+        "eta": 0.0,
+        "guidance_scale": 1.0,
+        "n_channels": 3,
+        "cwd": "",
+        "calc_LPIPS": true,
+        "beta_start": 0.0001,
+        "beta_end": 0.02,
+        "noise_init_img": "max",
+        "skip_noise_model_t": false,
+        "sf": 1,
+        "mask_name": "gt_keep_masks/face/000000.png",
+        "load_mask": false,
+        "mask_type": "random",
+        "mask_len_range": [
+          128,
+          129
+        ],
+        "mask_prob_range": [
+          0.5,
+          0.5
+        ],
+        "save_progressive_mask": false
+      },
+      "n_images": 100,
+      "published": {
+        "psnr": 34.03,
+        "lpips": 0.116,
+        "fid": 30.81,
+        "nfe": 20,
+        "sigma": 0.0
+      },
+      "paper_hyperparameters": {
+        "nfe": 20,
+        "lambda": 3.0,
+        "zeta": 1.0
+      },
+      "best_lambda_run": {
+        "eta": 0.0,
+        "zeta": 1.0,
+        "lambda": 3.0,
+        "psnr": 33.5443,
+        "psnr_y": 38.9043,
+        "lpips": 0.122,
+        "matches_paper_setting": true
+      },
+      "fid": 30.1371116780806,
+      "fid_note": "FID over 100 images is a high-variance estimate (same protocol size as the paper's subset)."
+    }
+  },
+  "mode": "benchmark",
+  "official_commit": "2a9898129a1b274131b98746e5b364bc20adc1e1",
+  "model": "diffusion_ffhq_10m",
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "hostname": "9563bff86d5f",
+    "time": "2026-11-27 10:52:34",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "cudnn": 92800,
+    "gpu": "Tesla T4",
+    "gpu_mem_gb": 14.6,
+    "gpu_capability": "7.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "segyio": "unknown",
+    "skimage": "0.25.2",
+    "cv2": "4.14.0",
+    "matplotlib": "3.10.0",
+    "lpips": "unknown",
+    "yaml": "6.0.3",
+    "slurm_job_id": null
+  },
+  "label": "BENCHMARK REPRODUCTION (FFHQ 100-image subset)"
+}

@@ -1,0 +1,368 @@
+{
+  "created": "2026-11-26T15:27:59",
+  "stages": {
+    "smoke_test/download_datasets": {
+      "status": "completed",
+      "started": "2026-11-26T15:27:59",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "datasets": [
+          "marmousi2"
+        ]
+      },
+      "finished": "2026-11-26T15:28:07",
+      "outputs": [
+        "datasets/synthetic/marmousi2/vp_marmousi-ii.segy",
+        "datasets/synthetic/marmousi2/density_marmousi-ii.segy"
+      ]
+    },
+    "smoke_test/preprocess": {
+      "status": "completed",
+      "started": "2026-11-26T15:28:09",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "datasets": [
+          "marmousi2"
+        ]
+      },
+      "finished": "2026-11-26T15:28:12",
+      "outputs": [
+        "datasets/processed/marmousi2"
+      ]
+    },
+    "smoke_test/train": {
+      "status": "completed",
+      "started": "2026-11-26T15:28:15",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T15:28:21",
+      "outputs": [
+        "checkpoints/seismic/smoke_test/ema_best.pt"
+      ]
+    },
+    "smoke_test/inference": {
+      "status": "completed",
+      "started": "2026-11-26T15:28:25",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T15:28:26",
+      "outputs": [
+        "results/synthetic/smoke_test/marmousi2/denoise_gaussian/sec0",
+        "results/synthetic/smoke_test/marmousi2/missing_traces_random/sec0"
+      ]
+    },
+    "smoke_test/evaluate": {
+      "status": "completed",
+      "started": "2026-11-26T15:28:28",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T15:28:28",
+      "outputs": [
+        "results/metrics/smoke_test/dataset_level_metrics.csv",
+        "results/metrics/smoke_test/per_sample_metrics.csv",
+        "results/metrics/smoke_test/factual_summary.md",
+        "results/metrics/smoke_test/all_metrics.json",
+        "results/metrics/smoke_test/inference_summary.json"
+      ]
+    },
+    "smoke_test/figures": {
+      "status": "completed",
+      "started": "2026-11-26T15:31:02",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T15:31:12",
+      "outputs": [
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_sections.png",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_zoom.png",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_trace.png",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/smoke_test/marmousi2/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_sections.png",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_sections.pdf",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_zoom.png",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_trace.png",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_trace.pdf",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_spectrum.png",
+        "results/figures/smoke_test/marmousi2/missing_traces_random_sec0_spectrum.pdf",
+        "results/training_curves/smoke_test/training_curves.png",
+        "results/training_curves/smoke_test/training_curves.pdf",
+        "results/figures/smoke_test/summary/denoise_gaussian_snr_mean.png",
+        "results/figures/smoke_test/summary/denoise_gaussian_snr_mean.pdf",
+        "results/figures/smoke_test/summary/denoise_gaussian_ssim_mean.png",
+        "results/figures/smoke_test/summary/denoise_gaussian_ssim_mean.pdf",
+        "results/figures/smoke_test/summary/missing_traces_random_snr_mean.png",
+        "results/figures/smoke_test/summary/missing_traces_random_snr_mean.pdf",
+        "results/figures/smoke_test/summary/missing_traces_random_ssim_mean.png",
+        "results/figures/smoke_test/summary/missing_traces_random_ssim_mean.pdf",
+        "results/figures/smoke_test/summary/runtime.png",
+        "results/figures/smoke_test/summary/runtime.pdf",
+        "results/figures/original_paper/original_demo_grid.png",
+        "results/figures/original_paper/original_demo_grid.pdf"
+      ]
+    },
+    "smoke_test/tables": {
+      "status": "completed",
+      "started": "2026-11-26T15:28:38",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T15:28:38",
+      "outputs": [
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/denoise_gaussian_full_snr.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/denoise_gaussian_full_psnr.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/denoise_gaussian_full_ssim.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/missing_traces_random_full_snr.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/missing_traces_random_full_psnr.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/missing_traces_random_full_ssim.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/missing_traces_random_missing_traces_only_snr.csv",
+        "/content/DiffPIR_Seismic_Project/results/tables/smoke_test/missing_traces_random_missing_traces_only_psnr.csv"
+      ]
+    },
+    "smoke_test/download_checkpoints": {
+      "status": "completed",
+      "started": "2026-11-26T15:29:04",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "models": [
+          "diffusion_ffhq_10m"
+        ]
+      },
+      "finished": "2026-11-26T15:29:22",
+      "outputs": [
+        "checkpoints/pretrained/diffusion_ffhq_10m.pt"
+      ]
+    },
+    "original/original_demo": {
+      "status": "completed",
+      "started": "2026-11-26T15:29:27",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "tasks": [
+          "inpaint_box",
+          "deblur_gaussian"
+        ]
+      },
+      "finished": "2026-11-26T15:31:00",
+      "outputs": [
+        "results/original_paper/demo/inpaint_box/official_output",
+        "results/original_paper/demo/deblur_gaussian/official_output"
+      ]
+    },
+    "quick_experiment/download_datasets": {
+      "status": "completed",
+      "started": "2026-11-26T15:41:26",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "datasets": [
+          "bp2004",
+          "viking_graben",
+          "f3_netherlands"
+        ]
+      },
+      "finished": "2026-11-26T15:53:16",
+      "outputs": [
+        "datasets/synthetic/bp2004/vel_z6.25m_x12.5m_exact.segy.gz",
+        "datasets/synthetic/bp2004/density_z6.25m_x12.5m.segy.gz",
+        "datasets/synthetic/bp2004/2004_Benchmark_READMES.pdf",
+        "datasets/real_2d_marine/seismic.segy",
+        "datasets/real_3d_marine/data.zip"
+      ]
+    },
+    "quick_experiment/preprocess": {
+      "status": "completed",
+      "started": "2026-11-26T16:05:21",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {
+        "datasets": [
+          "viking_graben"
+        ]
+      },
+      "finished": "2026-11-26T16:05:29",
+      "outputs": [
+        "datasets/processed/viking_graben"
+      ]
+    },
+    "quick_experiment/train": {
+      "status": "completed",
+      "started": "2026-11-26T15:58:34",
+      "host": "a3e45ed85bc1",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-26T16:00:13",
+      "outputs": [
+        "checkpoints/seismic/quick_experiment/ema_best.pt"
+      ]
+    },
+    "quick_experiment/figures": {
+      "status": "completed",
+      "started": "2026-11-27T11:27:43",
+      "host": "9563bff86d5f",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-27T11:29:03",
+      "outputs": [
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/bp2004/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/bp2004/missing_traces_random_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/marmousi2/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/marmousi2/missing_traces_random_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_2d/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/field_denoise_sec0_field.png",
+        "results/figures/quick_experiment/utah_forge_2d/field_denoise_sec0_field.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/field_denoise_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_2d/field_denoise_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_2d/missing_traces_random_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/viking_graben/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/viking_graben/field_denoise_sec0_field.png",
+        "results/figures/quick_experiment/viking_graben/field_denoise_sec0_field.pdf",
+        "results/figures/quick_experiment/viking_graben/field_denoise_sec0_spectrum.png",
+        "results/figures/quick_experiment/viking_graben/field_denoise_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/viking_graben/missing_traces_random_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_3d/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/field_denoise_sec0_field.png",
+        "results/figures/quick_experiment/utah_forge_3d/field_denoise_sec0_field.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/field_denoise_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_3d/field_denoise_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/utah_forge_3d/missing_traces_random_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_sections.png",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_sections.pdf",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_zoom.png",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_zoom.pdf",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_trace.png",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_trace.pdf",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_spectrum.png",
+        "results/figures/quick_experiment/f3_netherlands/denoise_gaussian_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/f3_netherlands/field_denoise_sec0_field.png",
+        "results/figures/quick_experiment/f3_netherlands/field_denoise_sec0_field.pdf",
+        "results/figures/quick_experiment/f3_netherlands/field_denoise_sec0_spectrum.png",
+        "results/figures/quick_experiment/f3_netherlands/field_denoise_sec0_spectrum.pdf",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_sections.png",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_sections.pdf",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_zoom.png",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_zoom.pdf",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_trace.png",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_trace.pdf",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_spectrum.png",
+        "results/figures/quick_experiment/f3_netherlands/missing_traces_random_sec0_spectrum.pdf",
+        "results/training_curves/quick_experiment/training_curves.png",
+        "results/training_curves/quick_experiment/training_curves.pdf",
+        "results/figures/quick_experiment/summary/denoise_gaussian_snr_mean.png",
+        "results/figures/quick_experiment/summary/denoise_gaussian_snr_mean.pdf",
+        "results/figures/quick_experiment/summary/denoise_gaussian_ssim_mean.png",
+        "results/figures/quick_experiment/summary/denoise_gaussian_ssim_mean.pdf",
+        "results/figures/quick_experiment/summary/missing_traces_random_snr_mean.png",
+        "results/figures/quick_experiment/summary/missing_traces_random_snr_mean.pdf",
+        "results/figures/quick_experiment/summary/missing_traces_random_ssim_mean.png",
+        "results/figures/quick_experiment/summary/missing_traces_random_ssim_mean.pdf",
+        "results/figures/quick_experiment/summary/runtime.png",
+        "results/figures/quick_experiment/summary/runtime.pdf",
+        "results/figures/original_paper/original_demo_grid.png",
+        "results/figures/original_paper/original_demo_grid.pdf",
+        "results/figures/original_paper/original_benchmark_grid.png",
+        "results/figures/original_paper/original_benchmark_grid.pdf"
+      ]
+    },
+    "quick_experiment/tables": {
+      "status": "completed",
+      "started": "2026-11-27T11:15:16",
+      "host": "9563bff86d5f",
+      "slurm_job_id": null,
+      "info": {},
+      "finished": "2026-11-27T11:15:16",
+      "outputs": [
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/denoise_gaussian_full_snr.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/denoise_gaussian_full_psnr.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/denoise_gaussian_full_ssim.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/missing_traces_random_full_snr.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/missing_traces_random_full_psnr.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/missing_traces_random_full_ssim.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/missing_traces_random_missing_traces_only_snr.csv",
+        "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/results/tables/quick_experiment/missing_traces_random_missing_traces_only_psnr.csv"
+      ]
+    }
+  },
+  "updated": "2026-11-27T11:29:03"
+}

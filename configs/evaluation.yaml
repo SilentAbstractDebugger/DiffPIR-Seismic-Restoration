@@ -1,0 +1,7 @@
+# Stage overlay for scripts/evaluate_results.py
+stage: evaluation
+evaluation:
+  data_range: 2.0            # normalised amplitudes live in [-1, 1]
+  metrics: [psnr, ssim, rmse, mae, snr, snr_improvement, rel_error]
+  field_metrics: [residual_signal_correlation, spectrum_ratio, local_similarity]
+  aggregate: mean            # per-sample values are also saved

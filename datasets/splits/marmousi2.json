@@ -1,0 +1,47 @@
+{
+  "method": "lateral_blocks",
+  "guard_traces": 128,
+  "width": 3400,
+  "ranges": {
+    "train": [
+      0,
+      2201
+    ],
+    "val": [
+      2329,
+      2801
+    ],
+    "test": [
+      2929,
+      3400
+    ]
+  },
+  "train": [
+    [
+      0,
+      0,
+      2201
+    ]
+  ],
+  "val": [
+    [
+      0,
+      2329,
+      2801
+    ]
+  ],
+  "test": [
+    [
+      0,
+      2929,
+      3400
+    ]
+  ],
+  "patch_counts_uncapped": {
+    "train": 510,
+    "val": 105,
+    "test": 105
+  },
+  "patch_size": 128,
+  "patch_stride": 64
+}

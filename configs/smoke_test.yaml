@@ -1,0 +1,20 @@
+# SMOKE TEST profile - checks that every stage of the pipeline RUNS.
+# Its numbers are NOT scientific results (tiny model, ~minutes of training).
+profile: smoke_test
+model: {image_size: 64, num_channels: 32, num_res_blocks: 1, attention_resolutions: "8", channel_mult: "1,2,2", num_head_channels: 32}
+data:
+  patch_size: 64
+  patch_stride: 64
+  guard_band_traces: 64
+  datasets: [marmousi2]
+  allow_fixture: true          # if Marmousi2 is not downloaded, use the labelled test fixture
+  max_patches_per_split: 512
+training: {batch_size: 8, max_steps: 60, warmup_steps: 10, log_every: 10, val_every: 30, ckpt_every: 30, num_workers: 2, val_batches: 2, amp: none, time_budget_hours: 0.5}
+restoration: {iter_num: 10, tile_size: 64, tile_overlap: 16, tile_batch: 16}
+experiments:
+  test_sections_per_dataset: 1
+  max_section_width: 128
+  max_section_samples: 128
+  methods: [degraded, baseline, diffpir_seismic]
+  task_list: [denoise_gaussian, missing_traces_random]
+  run_field_denoise: false

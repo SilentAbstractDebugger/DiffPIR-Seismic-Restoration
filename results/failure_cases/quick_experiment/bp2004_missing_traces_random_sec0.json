@@ -1,0 +1,6 @@
+{
+  "reason": "DiffPIR (seismic prior) SNR below best conventional baseline",
+  "diffpir_snr": 14.020454481353514,
+  "best_baseline_snr": 19.413749208719327,
+  "run": "results/synthetic/quick_experiment/bp2004/missing_traces_random/sec0"
+}

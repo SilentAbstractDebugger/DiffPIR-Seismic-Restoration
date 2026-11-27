@@ -1,0 +1,6 @@
+{
+  "reason": "DiffPIR (seismic prior) SNR below best conventional baseline",
+  "diffpir_snr": 15.253469873195034,
+  "best_baseline_snr": 17.43574814752705,
+  "run": "results/real_2d_marine/quick_experiment/viking_graben/missing_traces_random/sec0"
+}

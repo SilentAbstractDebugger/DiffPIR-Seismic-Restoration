@@ -1,0 +1,21 @@
+# Project dependencies (PyTorch itself is installed by setup/setup_environment.sh from the
+# CUDA wheel index: torch==2.3.1, torchvision==0.18.1, CUDA 12.1 runtime bundled).
+# Python 3.10 (Ubuntu 22.04 default). Pinned for reproducibility; NumPy kept < 2 because
+# hdf5storage/segyio/lpips builds of this era expect the NumPy 1.x ABI.
+numpy==1.26.4
+scipy==1.11.4
+opencv-python-headless==4.9.0.80   # official repo pins opencv 4.7 GUI builds; headless is equivalent for this code
+Pillow==10.3.0
+matplotlib==3.8.4
+scikit-image==0.22.0
+segyio==1.9.12
+PyYAML==6.0.1
+h5py==3.11.0
+hdf5storage==0.1.19                # same version as the official requirements.txt
+lpips==0.1.4                       # same version as the official requirements.txt
+requests==2.32.3
+gdown==5.2.0
+pandas==2.2.2
+tqdm==4.66.4
+pytest==8.2.2
+pytorch-fid==0.3.0                 # only for the optional FID in the benchmark reproduction

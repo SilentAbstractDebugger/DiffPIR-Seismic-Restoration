@@ -1,0 +1,350 @@
+{
+  "marmousi2": [
+    {
+      "file": "density_marmousi-ii.segy",
+      "bytes": 155653444,
+      "endian": "big",
+      "n_traces": 13601,
+      "n_samples": 2801,
+      "dt_ms": 4.816,
+      "sample_format_code": 1,
+      "headers": {
+        "field_record": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_number": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "cdp": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "inline_189": {
+          "min": 1065353216,
+          "max": 1065353216,
+          "n_unique_sampled": 1
+        },
+        "crossline_193": {
+          "min": 1065353216,
+          "max": 1065353216,
+          "n_unique_sampled": 1
+        },
+        "offset": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_id_code": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        }
+      },
+      "amplitude_stats_sampled": {
+        "min": 1.0099992752075195,
+        "max": 2.626999855041504,
+        "std": 0.4399242401123047,
+        "n_zero_traces": 0
+      },
+      "textual_header_first_lines": [
+        "Synthetic header made by Segy2sep",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000X<\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      ]
+    },
+    {
+      "file": "vp_marmousi-ii.segy",
+      "bytes": 155653444,
+      "endian": "big",
+      "n_traces": 13601,
+      "n_samples": 2801,
+      "dt_ms": 4.816,
+      "sample_format_code": 1,
+      "headers": {
+        "field_record": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_number": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "cdp": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "inline_189": {
+          "min": 1065353216,
+          "max": 1065353216,
+          "n_unique_sampled": 1
+        },
+        "crossline_193": {
+          "min": 1065353216,
+          "max": 1065353216,
+          "n_unique_sampled": 1
+        },
+        "offset": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_id_code": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        }
+      },
+      "amplitude_stats_sampled": {
+        "min": 1.0279998779296875,
+        "max": 4.699999809265137,
+        "std": 0.9741621613502502,
+        "n_zero_traces": 0
+      },
+      "textual_header_first_lines": [
+        "Synthetic header made by Segy2sep",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000X\u0000\u0000\u0000\u0000m\u0000\u0000\u0000\u0000\u0002\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      ]
+    }
+  ],
+  "bp2004": [
+    {
+      "file": "density_z6.25m_x12.5m.segy",
+      "bytes": 42537780,
+      "endian": "big",
+      "n_traces": 5395,
+      "n_samples": 1911,
+      "dt_ms": 24.08,
+      "sample_format_code": 1,
+      "headers": {
+        "field_record": {
+          "min": 1,
+          "max": 1,
+          "n_unique_sampled": 1
+        },
+        "trace_number": {
+          "min": 1,
+          "max": 5395,
+          "n_unique_sampled": 2000
+        },
+        "cdp": {
+          "min": 1,
+          "max": 5395,
+          "n_unique_sampled": 2000
+        },
+        "inline_189": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "crossline_193": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "offset": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_id_code": {
+          "min": 1,
+          "max": 1,
+          "n_unique_sampled": 1
+        }
+      },
+      "amplitude_stats_sampled": {
+        "min": 1.0,
+        "max": 2.7022476196289062,
+        "std": 0.43536362051963806,
+        "n_zero_traces": 0
+      },
+      "textual_header_first_lines": [
+        "C 1  density_z6.25m_x12.5m.segy",
+        "C 2  Density model",
+        "C 3  axis   z    x    y",
+        "C 4  size   1911 5395 1",
+        "C 5  origin 0    0    0",
+        "C 6  delta  6.25 12.5 1",
+        "C 7  unit   meter",
+        "C 8"
+      ]
+    },
+    {
+      "file": "vel_z6.25m_x12.5m_exact.segy",
+      "bytes": 42537780,
+      "endian": "big",
+      "n_traces": 5395,
+      "n_samples": 1911,
+      "dt_ms": 4.0,
+      "sample_format_code": 1,
+      "headers": {
+        "field_record": {
+          "min": 1,
+          "max": 1,
+          "n_unique_sampled": 1
+        },
+        "trace_number": {
+          "min": 1,
+          "max": 5395,
+          "n_unique_sampled": 2000
+        },
+        "cdp": {
+          "min": 1,
+          "max": 5395,
+          "n_unique_sampled": 2000
+        },
+        "inline_189": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "crossline_193": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "offset": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "trace_id_code": {
+          "min": 1,
+          "max": 1,
+          "n_unique_sampled": 1
+        }
+      },
+      "amplitude_stats_sampled": {
+        "min": 1429.000244140625,
+        "max": 4790.0,
+        "std": 1112.923828125,
+        "n_zero_traces": 0
+      },
+      "textual_header_first_lines": [
+        "C 1  vel_z6.25m_x12.5m_exact.segy",
+        "C 2  Exact velocity model",
+        "C 3  axis   z    x    y",
+        "C 4  size   1911 5395 1",
+        "C 5  origin 0    0    0",
+        "C 6  delta  6.25 12.5 1",
+        "C 7  unit   meter",
+        "C 8"
+      ]
+    }
+  ],
+  "viking_graben": [
+    {
+      "file": "seismic.segy",
+      "bytes": 749552400,
+      "endian": "big",
+      "n_traces": 120120,
+      "n_samples": 1500,
+      "dt_ms": 4.0,
+      "sample_format_code": 1,
+      "headers": {
+        "field_record": {
+          "min": 3,
+          "max": 1003,
+          "n_unique_sampled": 1001
+        },
+        "trace_number": {
+          "min": 1,
+          "max": 120,
+          "n_unique_sampled": 120
+        },
+        "cdp": {
+          "min": 1,
+          "max": 2142,
+          "n_unique_sampled": 1805
+        },
+        "inline_189": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "crossline_193": {
+          "min": 0,
+          "max": 0,
+          "n_unique_sampled": 1
+        },
+        "offset": {
+          "min": -3237,
+          "max": -262,
+          "n_unique_sampled": 120
+        },
+        "trace_id_code": {
+          "min": 1,
+          "max": 1,
+          "n_unique_sampled": 1
+        }
+      },
+      "amplitude_stats_sampled": {
+        "min": -1279.501953125,
+        "max": 1075.044921875,
+        "std": 24.926767349243164,
+        "n_zero_traces": 0
+      },
+      "textual_header_first_lines": [
+        "C 1 CLIENT                        COMPANY                       CREW NO",
+        "C 2 LINE            AREA                        MAP ID",
+        "C 3 REEL NO           DAY-START OF REEL     YEAR      OBSERVER",
+        "C 4 INSTRUMENT: MFG            MODEL            SERIAL NO",
+        "C 5 DATA TRACES/RECORD        AUXILIARY TRACES/RECORD         CDP FOLD",
+        "C 6 SAMPLE INTERNAL         SAMPLES/TRACE       BITS/IN      BYTES/SAMPLE",
+        "C 7 RECORDING FORMAT        FORMAT THIS REEL        MEASUREMENT SYSTEM",
+        "C 8 SAMPLE CODE: FLOATING PT     FIXED PT     FIXED PT-GAIN     CORRELATED"
+      ]
+    }
+  ],
+  "f3_netherlands": [
+    {
+      "file": "extracted/data/test_once/test1_seismic.npy",
+      "shape": [
+        200,
+        701,
+        255
+      ],
+      "dtype": "float64",
+      "bytes": 286008128
+    },
+    {
+      "file": "extracted/data/test_once/test2_seismic.npy",
+      "shape": [
+        601,
+        200,
+        255
+      ],
+      "dtype": "float64",
+      "bytes": 245208128
+    },
+    {
+      "file": "extracted/data/train/train_seismic.npy",
+      "shape": [
+        401,
+        701,
+        255
+      ],
+      "dtype": "float64",
+      "bytes": 573446168
+    }
+  ]
+}

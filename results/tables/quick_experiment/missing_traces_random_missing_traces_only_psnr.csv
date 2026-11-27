@@ -1,0 +1,5 @@
+dataset,degraded,linear_interp,pocs,diffpir_zeroshot,diffpir_seismic
+marmousi2,18.53 $\pm$ 0.00,40.34 $\pm$ 0.00,36.42 $\pm$ 0.00,10.37 $\pm$ 0.00,38.42 $\pm$ 0.00
+bp2004,21.16 $\pm$ 0.00,37.60 $\pm$ 0.00,33.13 $\pm$ 0.00,10.48 $\pm$ 0.00,32.21 $\pm$ 0.00
+viking_graben,15.06 $\pm$ 0.00,29.38 $\pm$ 0.00,24.24 $\pm$ 0.00,9.91 $\pm$ 0.00,27.20 $\pm$ 0.00
+f3_netherlands,17.68 $\pm$ 0.00,29.15 $\pm$ 0.00,25.35 $\pm$ 0.00,10.28 $\pm$ 0.00,26.53 $\pm$ 0.00

@@ -1,0 +1,36 @@
+{
+  "profile": "quick_experiment",
+  "methods": [
+    "degraded",
+    "baseline",
+    "diffpir_seismic",
+    "diffpir_zeroshot"
+  ],
+  "datasets": [
+    "marmousi2",
+    "bp2004",
+    "utah_forge_2d",
+    "viking_graben",
+    "utah_forge_3d",
+    "f3_netherlands"
+  ],
+  "runs": [
+    "results/synthetic/quick_experiment/marmousi2/denoise_gaussian/sec0",
+    "results/synthetic/quick_experiment/marmousi2/missing_traces_random/sec0",
+    "results/synthetic/quick_experiment/bp2004/denoise_gaussian/sec0",
+    "results/synthetic/quick_experiment/bp2004/missing_traces_random/sec0",
+    "results/real_2d_land/quick_experiment/utah_forge_2d/denoise_gaussian/sec0",
+    "results/real_2d_land/quick_experiment/utah_forge_2d/missing_traces_random/sec0",
+    "results/real_2d_land/quick_experiment/utah_forge_2d/field_denoise/sec0",
+    "results/real_2d_marine/quick_experiment/viking_graben/denoise_gaussian/sec0",
+    "results/real_2d_marine/quick_experiment/viking_graben/missing_traces_random/sec0",
+    "results/real_2d_marine/quick_experiment/viking_graben/field_denoise/sec0",
+    "results/real_3d_land/quick_experiment/utah_forge_3d/denoise_gaussian/sec0",
+    "results/real_3d_land/quick_experiment/utah_forge_3d/missing_traces_random/sec0",
+    "results/real_3d_land/quick_experiment/utah_forge_3d/field_denoise/sec0",
+    "results/real_3d_marine/quick_experiment/f3_netherlands/denoise_gaussian/sec0",
+    "results/real_3d_marine/quick_experiment/f3_netherlands/missing_traces_random/sec0",
+    "results/real_3d_marine/quick_experiment/f3_netherlands/field_denoise/sec0"
+  ],
+  "skipped": []
+}

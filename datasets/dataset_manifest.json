@@ -1,0 +1,482 @@
+{
+  "note": "Planned datasets. Entries are filled with real sizes/SHA256 by scripts/download_datasets.py and with measured geometry by scripts/inspect_datasets.py. Nothing has been downloaded yet.",
+  "datasets": {
+    "marmousi2": {
+      "status": "downloaded",
+      "files": {
+        "vp_marmousi-ii.segy": {
+          "url": "https://ahay.org/data/marm2/vp_marmousi-ii.segy",
+          "bytes": 155653444,
+          "sha256": "2722a5de0645d8fcf5750f380893d4875383af9b24988ece0bd07b943f5b0c91",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:28:04"
+        },
+        "density_marmousi-ii.segy": {
+          "url": "https://ahay.org/data/marm2/density_marmousi-ii.segy",
+          "bytes": 155653444,
+          "sha256": "10ec5c4274a63ffde2ac94dda4f062d5b83827efcefeb1a2ab22438a85f32967",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:28:07"
+        }
+      },
+      "display_name": "Marmousi2 (AGL Elastic Marmousi)",
+      "category": "synthetic",
+      "provider": "Allied Geophysical Laboratories, University of Houston",
+      "official_page": "https://wiki.seg.org/wiki/AGL_Elastic_Marmousi",
+      "license": "CC BY 4.0 (stated on the SEG Wiki page); copyright 2004 AGL, University of Houston",
+      "redistribution": "Allowed under CC BY 4.0 with attribution and the licence text kept with the data",
+      "citation": "Martin, G. S., Wiley, R., and Marfurt, K. J. (2006). Marmousi2: An elastic upgrade for Marmousi. The Leading Edge, 25(2), 156-166. doi:10.1190/1.2172306",
+      "data_type": "elastic earth MODEL in depth (Vp, Vs, density) - NOT recorded seismic data",
+      "known_geometry": "13601 x 2801 grid, 1.25 m spacing, 17 km x 3.5 km (Madagascar Marmousi2 docs)",
+      "inspection": [
+        {
+          "file": "density_marmousi-ii.segy",
+          "bytes": 155653444,
+          "endian": "big",
+          "n_traces": 13601,
+          "n_samples": 2801,
+          "dt_ms": 4.816,
+          "sample_format_code": 1,
+          "headers": {
+            "field_record": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_number": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "cdp": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "inline_189": {
+              "min": 1065353216,
+              "max": 1065353216,
+              "n_unique_sampled": 1
+            },
+            "crossline_193": {
+              "min": 1065353216,
+              "max": 1065353216,
+              "n_unique_sampled": 1
+            },
+            "offset": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_id_code": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            }
+          },
+          "amplitude_stats_sampled": {
+            "min": 1.0099992752075195,
+            "max": 2.626999855041504,
+            "std": 0.4399242401123047,
+            "n_zero_traces": 0
+          },
+          "textual_header_first_lines": [
+            "Synthetic header made by Segy2sep",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000X<\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+          ]
+        },
+        {
+          "file": "vp_marmousi-ii.segy",
+          "bytes": 155653444,
+          "endian": "big",
+          "n_traces": 13601,
+          "n_samples": 2801,
+          "dt_ms": 4.816,
+          "sample_format_code": 1,
+          "headers": {
+            "field_record": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_number": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "cdp": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "inline_189": {
+              "min": 1065353216,
+              "max": 1065353216,
+              "n_unique_sampled": 1
+            },
+            "crossline_193": {
+              "min": 1065353216,
+              "max": 1065353216,
+              "n_unique_sampled": 1
+            },
+            "offset": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_id_code": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            }
+          },
+          "amplitude_stats_sampled": {
+            "min": 1.0279998779296875,
+            "max": 4.699999809265137,
+            "std": 0.9741621613502502,
+            "n_zero_traces": 0
+          },
+          "textual_header_first_lines": [
+            "Synthetic header made by Segy2sep",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000X\u0000\u0000\u0000\u0000m\u0000\u0000\u0000\u0000\u0002\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+          ]
+        }
+      ]
+    },
+    "bp2004": {
+      "status": "downloaded",
+      "files": {
+        "vel_z6.25m_x12.5m_exact.segy.gz": {
+          "url": "https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/vel_z6.25m_x12.5m_exact.segy.gz",
+          "bytes": 19533256,
+          "sha256": "01b3d65c6318491b1412465c904614a6c35bd73ea0ffc6a8d866917181749b9c",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:41:28",
+          "decompressed": {
+            "name": "vel_z6.25m_x12.5m_exact.segy",
+            "bytes": 42537780
+          }
+        },
+        "density_z6.25m_x12.5m.segy.gz": {
+          "url": "https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/density_z6.25m_x12.5m.segy.gz",
+          "bytes": 24811979,
+          "sha256": "109b3d4e955f7afa79db322cdbc511d944fa89f92a4a2422ec9aa78cae07efbf",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:41:29",
+          "decompressed": {
+            "name": "density_z6.25m_x12.5m.segy",
+            "bytes": 42537780
+          }
+        },
+        "2004_Benchmark_READMES.pdf": {
+          "url": "https://s3.amazonaws.com/open.source.geoscience/open_data/bpvelanal2004/2004_Benchmark_READMES.pdf",
+          "bytes": 24615,
+          "sha256": "e29b003fc2161c44d2b9f04448195e58ebe6f476a195b31c3be77440adb60e24",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:41:30"
+        }
+      },
+      "display_name": "2004 BP Velocity Estimation Benchmark Model",
+      "category": "synthetic",
+      "provider": "BP (Billette & Brandsberg-Dahl), distributed via SEG Open Data",
+      "official_page": "https://wiki.seg.org/wiki/2004_BP_velocity_estimation_benchmark_model",
+      "license": "BP disclaimer: provided AS IS; redistribution must include original documentation/notice; modifications must be documented",
+      "redistribution": "Allowed only with BP's original notice and documentation of modifications (see LICENSES.md)",
+      "citation": "Billette, F. J., and Brandsberg-Dahl, S. (2005). The 2004 BP velocity benchmark. 67th EAGE Conference & Exhibition, B035.",
+      "data_type": "acoustic earth MODEL in depth (velocity + density) - NOT recorded seismic data",
+      "known_geometry": "6.25 m vertical x 12.5 m horizontal (from file names); grid size measured at runtime",
+      "inspection": [
+        {
+          "file": "density_z6.25m_x12.5m.segy",
+          "bytes": 42537780,
+          "endian": "big",
+          "n_traces": 5395,
+          "n_samples": 1911,
+          "dt_ms": 24.08,
+          "sample_format_code": 1,
+          "headers": {
+            "field_record": {
+              "min": 1,
+              "max": 1,
+              "n_unique_sampled": 1
+            },
+            "trace_number": {
+              "min": 1,
+              "max": 5395,
+              "n_unique_sampled": 2000
+            },
+            "cdp": {
+              "min": 1,
+              "max": 5395,
+              "n_unique_sampled": 2000
+            },
+            "inline_189": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "crossline_193": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "offset": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_id_code": {
+              "min": 1,
+              "max": 1,
+              "n_unique_sampled": 1
+            }
+          },
+          "amplitude_stats_sampled": {
+            "min": 1.0,
+            "max": 2.7022476196289062,
+            "std": 0.43536362051963806,
+            "n_zero_traces": 0
+          },
+          "textual_header_first_lines": [
+            "C 1  density_z6.25m_x12.5m.segy",
+            "C 2  Density model",
+            "C 3  axis   z    x    y",
+            "C 4  size   1911 5395 1",
+            "C 5  origin 0    0    0",
+            "C 6  delta  6.25 12.5 1",
+            "C 7  unit   meter",
+            "C 8"
+          ]
+        },
+        {
+          "file": "vel_z6.25m_x12.5m_exact.segy",
+          "bytes": 42537780,
+          "endian": "big",
+          "n_traces": 5395,
+          "n_samples": 1911,
+          "dt_ms": 4.0,
+          "sample_format_code": 1,
+          "headers": {
+            "field_record": {
+              "min": 1,
+              "max": 1,
+              "n_unique_sampled": 1
+            },
+            "trace_number": {
+              "min": 1,
+              "max": 5395,
+              "n_unique_sampled": 2000
+            },
+            "cdp": {
+              "min": 1,
+              "max": 5395,
+              "n_unique_sampled": 2000
+            },
+            "inline_189": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "crossline_193": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "offset": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "trace_id_code": {
+              "min": 1,
+              "max": 1,
+              "n_unique_sampled": 1
+            }
+          },
+          "amplitude_stats_sampled": {
+            "min": 1429.000244140625,
+            "max": 4790.0,
+            "std": 1112.923828125,
+            "n_zero_traces": 0
+          },
+          "textual_header_first_lines": [
+            "C 1  vel_z6.25m_x12.5m_exact.segy",
+            "C 2  Exact velocity model",
+            "C 3  axis   z    x    y",
+            "C 4  size   1911 5395 1",
+            "C 5  origin 0    0    0",
+            "C 6  delta  6.25 12.5 1",
+            "C 7  unit   meter",
+            "C 8"
+          ]
+        }
+      ]
+    },
+    "alaska_31_81": {
+      "status": "not downloaded yet",
+      "files": {}
+    },
+    "viking_graben": {
+      "status": "downloaded",
+      "files": {
+        "seismic.segy": {
+          "url": "https://s3.amazonaws.com/open.source.geoscience/open_data/Mobil_Avo_Viking_Graben_Line_12/seismic.segy",
+          "bytes": 749552400,
+          "sha256": "64cbb49796b940717c57cddf5c7e0130b56df7061009a770565bdd0978cfccf3",
+          "md5_published": null,
+          "md5_verified": false,
+          "downloaded": "2026-11-26 15:42:32"
+        }
+      },
+      "display_name": "Mobil AVO Viking Graben Line 12 (North Sea)",
+      "category": "real_2d_marine",
+      "provider": "Mobil (released for public research), distributed via SEG Open Data",
+      "official_page": "https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12",
+      "license": "Public research release via SEG Open Data; no formal licence text found - do not redistribute without checking",
+      "redistribution": "NOT confirmed - final ZIP stores only provenance + processed test sections if your supervisor approves",
+      "citation": "Keys, R. G., and Foster, D. J. (Eds.) (1998). Comparison of Seismic Inversion Methods on a Single Real Data Set. SEG Open File Publication No. 4.",
+      "data_type": "recorded 2D MARINE prestack shot gathers (field data)",
+      "known_geometry": "1001 shots x 120 channels, 1500 samples, dt = 4 ms, 25 m shot/receiver spacing (SEP DATALIB report; Madagascar viking recipe)",
+      "inspection": [
+        {
+          "file": "seismic.segy",
+          "bytes": 749552400,
+          "endian": "big",
+          "n_traces": 120120,
+          "n_samples": 1500,
+          "dt_ms": 4.0,
+          "sample_format_code": 1,
+          "headers": {
+            "field_record": {
+              "min": 3,
+              "max": 1003,
+              "n_unique_sampled": 1001
+            },
+            "trace_number": {
+              "min": 1,
+              "max": 120,
+              "n_unique_sampled": 120
+            },
+            "cdp": {
+              "min": 1,
+              "max": 2142,
+              "n_unique_sampled": 1805
+            },
+            "inline_189": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "crossline_193": {
+              "min": 0,
+              "max": 0,
+              "n_unique_sampled": 1
+            },
+            "offset": {
+              "min": -3237,
+              "max": -262,
+              "n_unique_sampled": 120
+            },
+            "trace_id_code": {
+              "min": 1,
+              "max": 1,
+              "n_unique_sampled": 1
+            }
+          },
+          "amplitude_stats_sampled": {
+            "min": -1279.501953125,
+            "max": 1075.044921875,
+            "std": 24.926767349243164,
+            "n_zero_traces": 0
+          },
+          "textual_header_first_lines": [
+            "C 1 CLIENT                        COMPANY                       CREW NO",
+            "C 2 LINE            AREA                        MAP ID",
+            "C 3 REEL NO           DAY-START OF REEL     YEAR      OBSERVER",
+            "C 4 INSTRUMENT: MFG            MODEL            SERIAL NO",
+            "C 5 DATA TRACES/RECORD        AUXILIARY TRACES/RECORD         CDP FOLD",
+            "C 6 SAMPLE INTERNAL         SAMPLES/TRACE       BITS/IN      BYTES/SAMPLE",
+            "C 7 RECORDING FORMAT        FORMAT THIS REEL        MEASUREMENT SYSTEM",
+            "C 8 SAMPLE CODE: FLOATING PT     FIXED PT     FIXED PT-GAIN     CORRELATED"
+          ]
+        }
+      ]
+    },
+    "teapot_dome": {
+      "status": "not downloaded yet",
+      "files": {}
+    },
+    "f3_netherlands": {
+      "status": "downloaded",
+      "files": {
+        "data.zip": {
+          "url": "https://zenodo.org/records/3755060/files/data.zip?download=1",
+          "bytes": 1051449986,
+          "sha256": "bc26b49fff91a5c236f90f78263e56cc6e495cf53d6c2b87c42cc50c3ec4881c",
+          "md5_published": "bc5932279831a95c0b244fd765376d85",
+          "md5_verified": true,
+          "downloaded": "2026-11-26 15:52:56",
+          "extracted_to": "datasets/real_3d_marine/extracted"
+        }
+      },
+      "display_name": "Netherlands F3 Block 3D (North Sea) - Alaudah et al. benchmark volumes",
+      "category": "real_3d_marine",
+      "provider": "dGB Earth Sciences / TNO (survey); Alaudah et al., Georgia Tech (benchmark packaging)",
+      "official_page": "https://zenodo.org/records/3755060",
+      "license": "Zenodo record: MIT; underlying F3 survey: CC BY-SA 3.0 (dGB Open Seismic Repository)",
+      "redistribution": "Allowed with attribution (share-alike for derived data)",
+      "citation": "Alaudah, Y., Michalowicz, P., Alfarraj, M., and AlRegib, G. (2019). A machine-learning benchmark for facies classification. Interpretation, 7(3), SE175-SE187. doi:10.1190/INT-2018-0249.1",
+      "data_type": "recorded 3D MARINE post-stack seismic volume (field data)",
+      "known_geometry": "runtime (volume shapes read from the .npy files)",
+      "inspection": [
+        {
+          "file": "extracted/data/test_once/test1_seismic.npy",
+          "shape": [
+            200,
+            701,
+            255
+          ],
+          "dtype": "float64",
+          "bytes": 286008128
+        },
+        {
+          "file": "extracted/data/test_once/test2_seismic.npy",
+          "shape": [
+            601,
+            200,
+            255
+          ],
+          "dtype": "float64",
+          "bytes": 245208128
+        },
+        {
+          "file": "extracted/data/train/train_seismic.npy",
+          "shape": [
+            401,
+            701,
+            255
+          ],
+          "dtype": "float64",
+          "bytes": 573446168
+        }
+      ]
+    }
+  }
+}

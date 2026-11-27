@@ -1,0 +1,7 @@
+{
+  "step": 60,
+  "max_steps": 60,
+  "best_val_loss": 0.5636755526065826,
+  "finished": true,
+  "elapsed_this_job_s": 4.2
+}

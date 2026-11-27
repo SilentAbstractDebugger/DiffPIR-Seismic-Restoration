@@ -1,0 +1,12 @@
+# Alternative to setup/setup_environment.sh for people who prefer conda directly:
+#   conda env create -p ./.venv -f environment.yml
+name: diffpir-seismic
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.3.1
+      - torchvision==0.18.1
+      - -r requirements.txt

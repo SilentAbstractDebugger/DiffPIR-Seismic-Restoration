@@ -1,0 +1,6 @@
+{
+  "reason": "DiffPIR (seismic prior) SNR below best conventional baseline",
+  "diffpir_snr": -4.472746292216232,
+  "best_baseline_snr": 21.058468686657807,
+  "run": "results/synthetic/smoke_test/marmousi2/missing_traces_random/sec0"
+}

@@ -1,0 +1,7 @@
+# Stage overlay for scripts/train_seismic.py. Merged between project.yaml and the profile.
+# Keep training hyper-parameters in project.yaml (training:) - this file only
+# holds settings that are specific to the training STAGE itself.
+stage: seismic_training
+training:
+  resume: auto        # auto = continue from checkpoints/training_state/latest.pt if it exists
+  save_ema: true

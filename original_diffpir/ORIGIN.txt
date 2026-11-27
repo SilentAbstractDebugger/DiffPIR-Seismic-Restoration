@@ -1,0 +1,9 @@
+Official DiffPIR implementation (unmodified copy)
+Repository : https://github.com/yuanzhi-zhu/DiffPIR
+Commit     : 2a9898129a1b274131b98746e5b364bc20adc1e1  (2024-11-27, message "fix")
+License    : MIT (see LICENSE in this folder)
+Copied on  : 2026-11-26
+Not included: pretrained checkpoints (model_zoo/*.pt) - fetched by scripts/download_checkpoints.py
+              motionblur helper (no license file upstream) - fetched by setup/setup_environment.sh
+              from https://github.com/LeviBorodenko/motionblur commit 578137887b2067c532bd4e422ff5afdcabfccebf
+NO FILE IN THIS FOLDER HAS BEEN EDITED. Verify with: python scripts/validate_outputs.py --check-original

@@ -1,0 +1,17 @@
+LogHandlers setup!
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/vgg.pth
+
+--- stderr ---
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+26-11-26 15:29:34.485 : eta:0.0, zeta:1.0, lambda:6.0, guidance_scale:1.0
+26-11-26 15:29:46.484 : batch---1--> PSNR: 20.6395dB; LPIPS: 0.1351; ave LPIPS: 0.1351
+26-11-26 15:29:46.539 : -----------> Average PSNR(RGB) of (demo_test) scale factor: (1), sigma: (0.000): 20.6395 dB
+26-11-26 15:29:46.540 : -----------> Average PSNR(Y) of (demo_test) scale factor: (1), sigma: (0.000): 25.6345 dB
+26-11-26 15:29:46.540 : -----------> Average LPIPS of (demo_test) scale factor: (1), sigma: (0.000): 0.1351
+26-11-26 15:29:46.540 : -----------> Average PSNR of (demo_test) 20.6395 dB
+26-11-26 15:29:46.540 : -----------> Average PSNR-Y of (demo_test) 25.6345 dB
+26-11-26 15:29:46.540 : -----------> Average LPIPS of (demo_test) 0.1351

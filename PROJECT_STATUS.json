@@ -1,0 +1,28 @@
+{
+ "as_of": "2026-11-26",
+ "components": {
+  "original_code_unmodified": "implemented_and_tested",
+  "original_driver": "tested_locally_cpu_wiring_only",
+  "original_demo_results": "blocked_by_server_access",
+  "original_benchmark": "requires_user_execution_and_manual_data",
+  "dataset_urls": "blocked_by_unavailable_data_network",
+  "download_pipeline": "implemented_and_tested",
+  "segy_readers_builders": "implemented_and_tested_synthetic_files",
+  "preprocessing": "implemented_and_tested",
+  "training": "tested_on_cpu",
+  "diffpir_sampler": "implemented_and_tested",
+  "zero_shot_prior": "tested_on_cpu_random_weights",
+  "baselines": "implemented_and_tested",
+  "metrics": "implemented_and_tested",
+  "runner_eval_figures_tables": "tested_on_cpu_fixture",
+  "slurm_orchestration": "tested_locally_simulated_sbatch",
+  "environment_setup": "requires_user_execution",
+  "powershell_scripts": "implemented_but_not_tested",
+  "packaging": "implemented_and_tested",
+  "seismic_training_results": "blocked_by_server_access",
+  "seismic_results": "blocked_by_server_access",
+  "manuscript": "incomplete_user_task",
+  "tested_on_gpu": "none"
+ },
+ "live_progress": "logs/progress_manifest.json"
+}

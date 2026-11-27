@@ -1,0 +1,127 @@
+{
+  "profile": "quick_experiment",
+  "checks": [
+    {
+      "check": "original code unmodified",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset marmousi2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset bp2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset utah_forge_2d",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset viking_graben",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset utah_forge_3d",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "processed dataset f3_netherlands",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "trained seismic checkpoint",
+      "ok": true,
+      "detail": "/content/FINAL_SUBMISSION/DiffPIR_Seismic_Project/checkpoints/seismic/quick_experiment"
+    },
+    {
+      "check": "training reached max_steps",
+      "ok": true,
+      "detail": "step 30000/30000"
+    },
+    {
+      "check": "results marmousi2/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results marmousi2/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results bp2004/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results bp2004/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results utah_forge_2d/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results utah_forge_2d/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results viking_graben/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results viking_graben/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results utah_forge_3d/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results utah_forge_3d/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results f3_netherlands/denoise_gaussian",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "results f3_netherlands/missing_traces_random",
+      "ok": true,
+      "detail": "1/1 sections"
+    },
+    {
+      "check": "evaluation tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "original demo reproduction",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "missing": [],
+  "complete": true
+}

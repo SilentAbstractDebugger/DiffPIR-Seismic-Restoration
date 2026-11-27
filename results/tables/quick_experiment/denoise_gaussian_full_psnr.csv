@@ -1,0 +1,5 @@
+dataset,degraded,bandpass,fx_decon,diffpir_zeroshot,diffpir_seismic
+marmousi2,26.03 $\pm$ 0.00,29.02 $\pm$ 0.00,34.80 $\pm$ 0.00,25.76 $\pm$ 0.00,30.31 $\pm$ 0.00
+bp2004,26.03 $\pm$ 0.00,30.41 $\pm$ 0.00,34.57 $\pm$ 0.00,25.70 $\pm$ 0.00,30.27 $\pm$ 0.00
+viking_graben,26.06 $\pm$ 0.00,24.75 $\pm$ 0.00,29.42 $\pm$ 0.00,25.78 $\pm$ 0.00,29.04 $\pm$ 0.00
+f3_netherlands,26.00 $\pm$ 0.00,21.78 $\pm$ 0.00,29.92 $\pm$ 0.00,25.61 $\pm$ 0.00,29.32 $\pm$ 0.00

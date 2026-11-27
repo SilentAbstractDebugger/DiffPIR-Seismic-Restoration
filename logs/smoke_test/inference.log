@@ -1,0 +1,3 @@
+2026-11-26 15:28:25 | INFO | inference | seismic prior: /content/DiffPIR_Seismic_Project/checkpoints/seismic/smoke_test/ema_best.pt (step 60, weights ema)
+2026-11-26 15:28:26 | INFO | inference | marmousi2/denoise_gaussian/sec0: degraded=9.72dB, bandpass=7.43dB, fx_decon=16.81dB, diffpir_seismic=9.92dB
+2026-11-26 15:28:26 | INFO | inference | marmousi2/missing_traces_random/sec0: degraded=3.01dB, linear_interp=21.06dB, pocs=13.72dB, diffpir_seismic=-4.47dB

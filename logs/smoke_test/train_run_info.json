@@ -1,0 +1,69 @@
+{
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "hostname": "a3e45ed85bc1",
+    "time": "2026-11-26 15:28:17",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "cudnn": 92800,
+    "gpu": "Tesla T4",
+    "gpu_mem_gb": 14.6,
+    "gpu_capability": "7.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "segyio": "unknown",
+    "skimage": "0.25.2",
+    "cv2": "4.14.0",
+    "matplotlib": "3.10.0",
+    "lpips": "unknown",
+    "yaml": "6.0.3",
+    "slurm_job_id": null
+  },
+  "model_cfg": {
+    "image_size": 64,
+    "in_channels": 1,
+    "num_channels": 32,
+    "num_res_blocks": 1,
+    "attention_resolutions": "8",
+    "channel_mult": "1,2,2",
+    "num_heads": 4,
+    "num_head_channels": 32,
+    "dropout": 0.1,
+    "learn_sigma": false,
+    "use_scale_shift_norm": true,
+    "resblock_updown": true,
+    "use_fp16": false
+  },
+  "training_cfg": {
+    "batch_size": 8,
+    "grad_accum": 1,
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "warmup_steps": 10,
+    "max_steps": 60,
+    "ema_decay": 0.9999,
+    "amp": "none",
+    "grad_clip": 1.0,
+    "num_workers": 2,
+    "log_every": 10,
+    "val_every": 30,
+    "ckpt_every": 30,
+    "time_budget_hours": 0.5,
+    "val_batches": 2,
+    "resume": "auto",
+    "save_ema": true
+  },
+  "datasets": [
+    "marmousi2"
+  ],
+  "patch_counts": {
+    "train": {
+      "marmousi2": 512
+    },
+    "val": {
+      "marmousi2": 128
+    }
+  }
+}

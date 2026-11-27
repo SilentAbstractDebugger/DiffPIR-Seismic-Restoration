@@ -1,0 +1,166 @@
+project:
+  name: DiffPIR_Seismic_Project
+  seed: 42
+  paths:
+    datasets: datasets
+    processed: datasets/processed
+    splits: datasets/splits
+    checkpoints: checkpoints
+    results: results
+    logs: logs
+    original: original_diffpir
+    progress_manifest: logs/progress_manifest.json
+storage:
+  quota_gb: 220
+  safety_margin_gb: 20
+  keep_last_checkpoints: 3
+server:
+  host: 10.13.1.162
+  user: ankur_d
+  remote_dir: DiffPIR_Seismic_Project
+slurm:
+  partition: ''
+  max_cpus: 40
+  max_mem_per_cpu_gb: 4
+  max_hours: 24
+  gpu_job:
+    cpus: 8
+    mem_gb: 32
+    hours: 23
+  cpu_job:
+    cpus: 8
+    mem_gb: 32
+    hours: 6
+  light_job:
+    cpus: 2
+    mem_gb: 8
+    hours: 1
+checkpoints:
+  pretrained:
+    diffusion_ffhq_10m:
+      file: diffusion_ffhq_10m.pt
+      source: Google Drive (DPS authors), file id 1BGwhRWUoguF-D8wlZ65tf227gp3cDUDh
+        - from official DiffPIR download.sh
+      gdrive_id: 1BGwhRWUoguF-D8wlZ65tf227gp3cDUDh
+      folder_url: https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh
+      architecture:
+        num_channels: 128
+        num_res_blocks: 1
+        attention_resolutions: '16'
+        image_size: 256
+        in_channels: 3
+        learn_sigma: true
+      training_data: FFHQ 256x256 faces
+      license: Released by the DPS authors (Chung et al. 2023) for research; no explicit
+        licence file - not redistributed
+    256x256_diffusion_uncond:
+      file: 256x256_diffusion_uncond.pt
+      url: https://openaipublic.blob.core.windows.net/diffusion/jul-2021/256x256_diffusion_uncond.pt
+      architecture:
+        num_channels: 256
+        num_res_blocks: 2
+        attention_resolutions: 8,16,32
+        image_size: 256
+        in_channels: 3
+        learn_sigma: true
+      training_data: ImageNet (ILSVRC2012) 256x256, unconditional
+      license: OpenAI guided-diffusion (MIT code licence); weights publicly hosted
+        by OpenAI - not redistributed in the ZIP
+model:
+  image_size: 128
+  in_channels: 1
+  num_channels: 128
+  num_res_blocks: 2
+  attention_resolutions: 16,8
+  channel_mult: 1,1,2,3,4
+  num_heads: 4
+  num_head_channels: 64
+  dropout: 0.1
+  learn_sigma: false
+  use_scale_shift_norm: true
+  resblock_updown: true
+  use_fp16: false
+diffusion:
+  num_train_timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+data:
+  patch_size: 128
+  patch_stride: 64
+  normalization: robust_percentile
+  norm_percentile: 99.5
+  split_fractions:
+    train: 0.7
+    val: 0.15
+    test: 0.15
+  guard_band_traces: 128
+  augment_flip_lateral: true
+  datasets:
+  - marmousi2
+  - bp2004
+  - utah_forge_2d
+  - viking_graben
+  - utah_forge_3d
+  - f3_netherlands
+training:
+  batch_size: 32
+  grad_accum: 1
+  lr: 0.0001
+  weight_decay: 0.0
+  warmup_steps: 1000
+  max_steps: 200000
+  ema_decay: 0.9999
+  amp: bf16
+  grad_clip: 1.0
+  num_workers: 6
+  log_every: 50
+  val_every: 2000
+  ckpt_every: 2000
+  time_budget_hours: 22.5
+  val_batches: 20
+restoration:
+  iter_num: 100
+  skip_type: quad
+  lambda_: 1.0
+  zeta: 0.3
+  eta: 0.0
+  guidance_scale: 1.0
+  tile_size: 128
+  tile_overlap: 32
+  tile_batch: 32
+  final_output: x0
+experiments:
+  test_sections_per_dataset: 2
+  max_section_width: 512
+  methods:
+  - degraded
+  - baseline
+  - diffpir_seismic
+  - diffpir_zeroshot
+  zeroshot_model: diffusion_ffhq_10m
+  tasks:
+    denoise_gaussian:
+      type: denoise
+      noise: gaussian
+      sigma: 0.1
+    denoise_bandlimited:
+      type: denoise
+      noise: bandlimited
+      sigma: 0.1
+      band_hz:
+      - 5
+      - 60
+    missing_traces_random:
+      type: missing_traces
+      mode: random
+      ratio: 0.5
+      sigma: 0.0
+    missing_traces_gap:
+      type: missing_traces
+      mode: gap
+      ratio: 0.15
+      sigma: 0.0
+  task_list:
+  - denoise_gaussian
+  - missing_traces_random
+  field_denoise_sigma: 0.05

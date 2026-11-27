@@ -1,0 +1,3 @@
+task,mode,lambda,zeta,matches_paper_setting,psnr_reproduced,lpips_reproduced,fid_reproduced,psnr_published,lpips_published,fid_published,n_images,seconds
+inpaint_box,demo,6.0,1.0,True,20.6395,0.1351,,,0.117,35.72,5,20.2
+deblur_gaussian,demo,7.0,0.3,True,23.4033,0.3125,,27.36,0.236,59.65,5,73.3
