@@ -2,7 +2,7 @@
 
 ### Reproduction and Adaptation of Denoising Diffusion Models for Plug-and-Play Image Restoration
 
-University research project under the supervision of **Prof. Simanchal Padhy**.
+
 
 ![Status](https://img.shields.io/badge/Experiments-Completed-success)
 ![Python](https://img.shields.io/badge/Python-3-blue)
@@ -43,28 +43,7 @@ Pinned upstream commit:
 The super-resolution reproduction patch is maintained separately
 in `reproduction_patches/`.
 
-## 2. Project Status
-
-| Component | Status |
-|---|---|
-| CPU implementation testing | Completed |
-| Original paper reproduction | Completed |
-| Six seismic dataset preprocessing | Completed |
-| GPU model training | Completed |
-| Model validation | Completed |
-| Seismic denoising | Completed |
-| Missing-trace reconstruction | Completed |
-| Classical baseline comparison | Completed |
-| Zero-shot diffusion comparison | Completed |
-| Experimental evaluation | Completed |
-| Result visualization | Completed |
-
-All major training and evaluation experiments were performed
-using Google Colab with an NVIDIA Tesla T4 GPU.
-
-The department GPU server was not used for the completed training.
-
-## 3. Overall Methodology
+## 2. Overall Methodology
 
 ```mermaid
 flowchart TD
@@ -84,7 +63,7 @@ flowchart TD
     L --> M
 ```
 
-## 4. Original Paper Reproduction
+## 3. Original Paper Reproduction
 
 The original DiffPIR framework was evaluated using the official
 pretrained FFHQ diffusion model and a 100-image FFHQ benchmark.
@@ -124,7 +103,7 @@ implementation may contribute to these discrepancies.
 
 ![FID Comparison](results/figures/original_paper/published_vs_reproduced_fid.png)
 
-## 5. Seismic Datasets
+## 4.Seismic Datasets
 
 Six datasets covering synthetic models and different field
 acquisition categories were used.
@@ -162,7 +141,7 @@ seismic slices.
 Dataset sources and split information are available in
 [datasets/](datasets/).
 
-## 6. Seismic Diffusion Model
+## 5. Seismic Diffusion Model
 
 A single-channel diffusion prior was trained from scratch using
 the guided-diffusion U-Net architecture.
@@ -201,7 +180,7 @@ Colab runtime interruption.
 
 ![Training and Validation Curves](results/training_curves/quick_experiment/training_curves.png)
 
-## 7. Seismic Restoration Framework
+## 6. Seismic Restoration Framework
 
 ```mermaid
 flowchart TD
@@ -237,7 +216,7 @@ iterative restoration framework.
 2. Random missing-trace reconstruction with 50% missing traces.
 3. Exploratory denoising of genuine field seismic sections.
 
-## 8. Compared Methods
+## 7. Compared Methods
 
 ### Gaussian Denoising
 
@@ -255,7 +234,7 @@ iterative restoration framework.
 - DiffPIR with trained seismic prior
 - DiffPIR with zero-shot FFHQ prior
 
-## 9. Experimental Results
+## 8. Experimental Results
 
 ### Gaussian Denoising — SNR (dB)
 
@@ -289,7 +268,7 @@ Higher values indicate better restoration.
 
 ![Missing Trace SSIM](results/figures/quick_experiment/summary/missing_traces_random_ssim_mean.png)
 
-## 10. Qualitative Results
+## 9. Qualitative Results
 
 ### Marmousi2 — Gaussian Denoising
 
@@ -319,7 +298,7 @@ Additional visualizations, amplitude spectra, trace comparisons,
 zoomed sections and failure cases are available in
 [results/](results/).
 
-## 11. Key Findings
+## 10. Key Findings
 
 - The trained seismic DiffPIR prior outperformed the zero-shot
   FFHQ prior in all 12 controlled dataset-task comparisons.
@@ -336,7 +315,7 @@ zoomed sections and failure cases are available in
 - The results do not establish universal superiority over
   classical seismic restoration methods.
 
-## 12. Evaluation Metrics
+## 11. Evaluation Metrics
 
 The evaluation pipeline includes:
 
@@ -354,7 +333,7 @@ The evaluation pipeline includes:
 For the original image restoration benchmark, LPIPS and FID
 were also evaluated.
 
-## 13. Repository Structure
+## 12. Repository Structure
 
 ```text
 DiffPIR-Seismic-Restoration/
@@ -397,7 +376,7 @@ DiffPIR-Seismic-Restoration/
 |-- README.md
 ```
 
-## 14. Installation and Reproduction
+## 13. Installation and Reproduction
 
 ### Clone the Repository
 
@@ -454,7 +433,7 @@ actual completed run configuration before reproducing results.
 - [Experimental Results](results/)
 - [Technical Documentation](documentation/)
 
-## 15. Dataset and Checkpoint Access
+## 14. Dataset and Checkpoint Access
 
 Raw datasets, processed seismic arrays, trained checkpoints,
 pretrained weights and complete experimental artifacts are
@@ -472,7 +451,7 @@ See [ARTIFACT_ACCESS.md](ARTIFACT_ACCESS.md) for additional details.
 External datasets and models must be obtained and used in
 accordance with their respective licenses.
 
-## 16. Limitations
+## 15. Limitations
 
 - The controlled seismic evaluation uses a limited number of
   held-out sections.
@@ -489,7 +468,7 @@ accordance with their respective licenses.
   therefore cannot be assessed using reference-based accuracy
   metrics.
 
-## 17. Citation
+## 16. Citation
 
 ```bibtex
 @inproceedings{zhu2023denoising,
@@ -503,7 +482,7 @@ accordance with their respective licenses.
 }
 ```
 
-## 18. Acknowledgements
+## 17. Acknowledgements
 
 This project builds upon the original DiffPIR implementation
 and publicly available seismic research datasets.
